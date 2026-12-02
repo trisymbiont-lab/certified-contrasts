@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Independent synthetic datasets following Nie--Wager setups A and B. Each cell is median normalized PEHE with a 95\% bootstrap interval over 20 generated datasets. CF3 configurations match the IHDP panel.}
+\label{tab:submission_nw_ab}
+\begin{tabular}{lcc}
+\toprule
+Model & Setup A & Setup B \\
+\midrule
+Causal Forest & 0.207 [0.192, 0.228] & 0.278 [0.261, 0.298] \\
+CRF + CT (reimplementation) & 0.698 [0.622, 0.723] & 0.629 [0.603, 0.674] \\
+TARNet & 0.215 [0.185, 0.247] & 0.223 [0.197, 0.247] \\
+DragonNet & 0.199 [0.188, 0.242] & 0.214 [0.199, 0.241] \\
+DragonNet + TARReg & 0.185 [0.166, 0.214] & 0.223 [0.211, 0.245] \\
+Logic-S + correction (CF3) & 0.251 [0.232, 0.279] & 0.185 [0.142, 0.203] \\
+Logic-T + correction (CF3) & 0.269 [0.243, 0.296] & 0.178 [0.152, 0.218] \\
+\bottomrule
+\end{tabular}
+\end{table}

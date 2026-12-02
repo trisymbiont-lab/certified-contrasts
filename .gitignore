@@ -1,0 +1,17 @@
+# saved evidence ships as a release asset (evidence-results.zip), not in git
+replication/artifact/results/
+
+# local environments and run workspaces
+.venv*/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+replication/replay*/
+replication/test-workspace/
+replication/refit-*/
+replication/pilot-*/
+replication/smoke/
+replication/staged-data/

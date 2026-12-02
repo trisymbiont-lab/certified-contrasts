@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{All 135 ACIC variants, including constant effects. Median normalized errors with 95\% bootstrap intervals.}
+\label{tab:submission_acic_all}
+\begin{tabular}{lcc}
+\toprule
+Model & PEHE & ATE error \\
+\midrule
+Causal Forest & 0.084 [0.065, 0.109] & 0.025 [0.017, 0.042] \\
+CRF + CT (reimplementation) & 0.424 [0.385, 0.513] & 0.130 [0.094, 0.171] \\
+TARNet & 0.223 [0.192, 0.277] & 0.044 [0.031, 0.055] \\
+DragonNet & 0.291 [0.252, 0.357] & 0.058 [0.044, 0.073] \\
+DragonNet + TARReg & 0.290 [0.215, 0.354] & 0.051 [0.038, 0.066] \\
+Logic-S & 0.124 [0.107, 0.159] & 0.102 [0.082, 0.118] \\
+Logic-S + correction & 0.135 [0.107, 0.183] & 0.058 [0.044, 0.070] \\
+Logic-S + arm predicates & 0.198 [0.159, 0.315] & 0.084 [0.057, 0.103] \\
+Logic-S + correction (CF3) & 0.107 [0.086, 0.138] & 0.033 [0.024, 0.045] \\
+Logic-T + correction (CF3) & 0.201 [0.158, 0.236] & 0.040 [0.030, 0.051] \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{The five Logic configurations in the complete IHDP/ACIC panel. S uses a treatment-conditional circuit; T fits separate arm circuits. CF3 averages three base fits and adds one final accepted correction. Base-only CF3 ablations remove that correction from the same fitted ensemble.}
+\label{tab:submission_model_roster}
+\begin{tabular}{llll}
+\toprule
+Paper name & Base & Symbolic deployment & Gate \\
+\midrule
+Logic-S & S & None & None \\
+Logic-S + correction & S & Additive & Held-out \\
+Logic-S + correction (CF3) & S ensemble & One correction & Crossfit \\
+Logic-T + correction (CF3) & T ensemble & One correction & Crossfit \\
+Logic-S + arm predicates & S refit & Arm-specific inputs & Held-out \\
+\bottomrule
+\end{tabular}
+\end{table}

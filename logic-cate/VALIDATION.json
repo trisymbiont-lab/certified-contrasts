@@ -1,0 +1,41 @@
+{
+  "scope": "Extraction/source identity, matched small fitting checks, standalone installed-wheel tests and runnable examples; not a rerun of paper benchmarks.",
+  "python": "3.13.13",
+  "numpy": "2.4.4",
+  "scikit_learn": "1.9.0",
+  "torch": "2.12.1+cu126",
+  "cuda_available": true,
+  "tests_passed": 85,
+  "tests_failed": 0,
+  "source_modules_verified": 10,
+  "original_runner_smoke_parity": {
+    "s": {
+      "potential_outcomes_bitwise_equal": true
+    },
+    "t": {
+      "potential_outcomes_bitwise_equal": true
+    },
+    "cf_s": {
+      "potential_outcomes_bitwise_equal": true,
+      "correction_decision_equal": true,
+      "selected_terms_equal": true,
+      "accepted": true
+    },
+    "cf_t": {
+      "potential_outcomes_bitwise_equal": true,
+      "correction_decision_equal": true,
+      "selected_terms_equal": true,
+      "accepted": true
+    }
+  },
+  "wheel_installed": true,
+  "external_directory_tests": true,
+  "original_project_imports_blocked": true,
+  "examples_passed": [
+    "quickstart.py",
+    "predicate_expansion.py"
+  ],
+  "wheel_and_sdist_metadata_check": "passed",
+  "publication_status": "not published",
+  "license_status": "not selected"
+}

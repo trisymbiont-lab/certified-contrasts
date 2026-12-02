@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Median PEHE, normalized by training-outcome SD, with 95\% bootstrap intervals on 1,000 IHDP cases and 61 heterogeneous ACIC variants. All methods share the same treatment-stratified 10\% test rows; development roles are given in Table~\ref{tab:data-roles}.}
+\label{tab:submission-accuracy-main}
+\begin{tabular}{lcc}
+\toprule
+Model & IHDP & ACIC (heterogeneous) \\
+\midrule
+Causal Forest & 0.559 [0.542, 0.581] & 0.095 [0.079, 0.139] \\
+CRF + CT (reimplementation) & 0.713 [0.695, 0.733] & 0.383 [0.302, 0.445] \\
+TARNet & 0.273 [0.268, 0.282] & 0.223 [0.187, 0.276] \\
+DragonNet & 0.248 [0.242, 0.255] & 0.237 [0.180, 0.289] \\
+DragonNet + TARReg & 0.241 [0.235, 0.247] & 0.239 [0.181, 0.311] \\
+Logic-S & 0.953 [0.928, 0.968] & 0.119 [0.093, 0.250] \\
+Logic-S + correction & 0.494 [0.483, 0.505] & 0.149 [0.107, 0.251] \\
+Logic-S + arm predicates & 0.688 [0.668, 0.706] & 0.162 [0.107, 0.274] \\
+Logic-S + correction (CF3) & 0.326 [0.318, 0.335] & 0.096 [0.067, 0.169] \\
+Logic-T + correction (CF3) & 0.260 [0.254, 0.267] & 0.162 [0.130, 0.211] \\
+\midrule
+Treatment-structured SR & 0.266 [0.258, 0.276] & 0.170 [0.117, 0.226] \\
+\bottomrule
+\end{tabular}
+\end{table}

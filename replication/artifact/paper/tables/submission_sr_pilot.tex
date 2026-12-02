@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Factual-training symbolic-search pilot. Medians of normalized errors and CPU wall time. Pooled standalone methods use more rows for symbolic fitting. These runs use the small Logic-S profile and are separate from the large CF3 benchmark.}
+\label{tab:submission_sr_pilot}
+\begin{tabular}{llrrr}
+\toprule
+Dataset & Method & PEHE & ATE error & Seconds \\
+\midrule
+IHDP (12) & Logic-S + correction & 0.437 & 0.089 & 2.59 \\
+IHDP (12) & Restricted SR (original splits) & 0.454 & 0.082 & 1.21 \\
+IHDP (12) & Restricted SR (pooled) & 0.216 & 0.019 & 2.04 \\
+IHDP (12) & Evolutionary SR-S (tuned GP) & 0.534 & 0.168 & 20.01 \\
+IHDP (12) & Evolutionary SR-T (tuned GP) & 0.406 & 0.084 & 39.21 \\
+ACIC (5) & Logic-S + correction & 0.111 & 0.024 & 16.48 \\
+ACIC (5) & Restricted SR (original splits) & 0.133 & 0.029 & 9.12 \\
+ACIC (5) & Restricted SR (pooled) & 0.033 & 0.026 & 31.67 \\
+ACIC (5) & Evolutionary SR-S (tuned GP) & 0.097 & 0.070 & 29.11 \\
+ACIC (5) & Evolutionary SR-T (tuned GP) & 0.524 & 0.082 & 55.78 \\
+\bottomrule
+\end{tabular}
+\end{table}

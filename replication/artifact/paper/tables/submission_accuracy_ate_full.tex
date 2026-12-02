@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Median absolute ATE error, normalized by training-outcome SD, with 95\% bootstrap intervals on 1,000 IHDP cases and 61 heterogeneous ACIC variants. All methods share the same treatment-stratified 10\% test rows; development roles are given in Table~\ref{tab:data-roles}.}
+\label{tab:submission-accuracy-ate_full}
+\begin{tabular}{lcc}
+\toprule
+Model & IHDP & ACIC (heterogeneous) \\
+\midrule
+Causal Forest & 0.073 [0.067, 0.078] & 0.028 [0.020, 0.042] \\
+CRF + CT (reimplementation) & 0.075 [0.071, 0.080] & 0.065 [0.038, 0.098] \\
+TARNet & 0.037 [0.034, 0.041] & 0.030 [0.023, 0.040] \\
+DragonNet & 0.033 [0.031, 0.036] & 0.043 [0.022, 0.058] \\
+DragonNet + TARReg & 0.038 [0.035, 0.041] & 0.028 [0.023, 0.044] \\
+Logic-S & 0.300 [0.282, 0.319] & 0.085 [0.058, 0.104] \\
+Logic-S + correction & 0.084 [0.079, 0.090] & 0.067 [0.053, 0.085] \\
+Logic-S + arm predicates & 0.179 [0.166, 0.190] & 0.058 [0.048, 0.088] \\
+Logic-S + correction (CF3) & 0.047 [0.044, 0.050] & 0.032 [0.020, 0.042] \\
+Logic-T + correction (CF3) & 0.034 [0.031, 0.036] & 0.034 [0.023, 0.046] \\
+\midrule
+Treatment-structured SR & 0.033 [0.030, 0.035] & 0.020 [0.012, 0.030] \\
+\bottomrule
+\end{tabular}
+\end{table}

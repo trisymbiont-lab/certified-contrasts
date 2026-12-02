@@ -1,0 +1,114 @@
+{
+  "variant": "ihdp_sim_005",
+  "model": "cpi.factual.s.crossfit.system.additive",
+  "seed": 42,
+  "selection": "Compact worked example from five-case pilot; not a typical-compression estimate.",
+  "program_source": "results/certification-s-crossfit-v1/ihdp_sim_005_programs.json",
+  "program_sha256": "b8884918e3e0575e34ff1475b9e3710735385ef02245427ebaa5791392e9faee",
+  "benchmark_source": "results/ihdp-crossfit-k3-full/runs/150c170196ff156c625b.json",
+  "base_nodes_before": 257,
+  "base_nodes_after": 42,
+  "correction_terms": 6,
+  "analytic_contrast_bound_raw": "0",
+  "rational_certificate_source": "results/certification-rational-30-v1/s_ihdp_sim_005.json",
+  "rational_certificate_sha256": "adf33e9de859088fd2dd08d4e7cfd81297534a082cd24e315550951751bddfa4",
+  "hinge_parameters": [
+    {
+      "control_constant": 0.05520941666327417,
+      "treated_constant": 0.05261424529224379,
+      "gain": 0.08488668501377106,
+      "threshold": 0.7658655345439911,
+      "terms": [
+        {
+          "index": 18,
+          "complement": true,
+          "weight": 0.3823206126689911
+        },
+        {
+          "index": 23,
+          "complement": false,
+          "weight": 0.3762372136116028
+        },
+        {
+          "index": 4,
+          "complement": false,
+          "weight": 0.2040679156780243
+        }
+      ]
+    },
+    {
+      "control_constant": 0.12530206516385078,
+      "treated_constant": 0.12530206516385078,
+      "gain": 0.06972278654575348,
+      "threshold": 0.6771413683891296,
+      "terms": [
+        {
+          "index": 5,
+          "complement": true,
+          "weight": 0.4275268316268921
+        },
+        {
+          "index": 8,
+          "complement": true,
+          "weight": 0.33710673451423645
+        },
+        {
+          "index": 10,
+          "complement": false,
+          "weight": 0.16757072508335114
+        }
+      ]
+    }
+  ],
+  "fold_scales": [
+    87.61352562904358,
+    87.90779209136963,
+    86.97205448150635
+  ],
+  "fold_3_control_constant": 0.36822713092129045,
+  "fold_3_treated_constant": 0.3979652396281518,
+  "hinge_rewrite_max_residual_raw": 3.552713678800501e-15,
+  "rational_hinge_rewrite_max_residual_raw": 3.552713678800501e-15,
+  "display_rounding": "Six decimals for readability; rounding is outside the zero-error certificate.",
+  "slice": {
+    "fold": 3,
+    "feature": "mother_age",
+    "anchor": [
+      0.6836734414100647,
+      0.625,
+      0.3333333432674408,
+      0.3333333432674408,
+      0.7203390002250671,
+      0.37037035822868347,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "selection": "Largest outcome range among the first six continuous inputs, at training medians.",
+    "max_common_outcome_shift_raw": 14.552381559853831,
+    "max_contrast_shift_raw": 3.552713678800501e-15
+  },
+  "checks": {
+    "audit_mode": "archived audit with artifact hash checks",
+    "cached_certificate_replayed": false,
+    "saved_prediction_arrays_match": false,
+    "hinge_structure_and_exact_clamp_bounds_checked": true,
+    "correction_included_once": true
+  }
+}

@@ -1,0 +1,921 @@
+{
+  "schema": "sandercock-oof-multiseed-v1",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "protocol": "Three-seed average of row-honest five-fold OOF scores; the reported Logic-S scores are the uncorrected outer-fold base predictions.",
+  "models": {
+    "logic_base": {
+      "label": "Logic-S",
+      "per_seed": [
+        {
+          "seed": 42,
+          "mean_arr": 0.02251554309870635,
+          "factual_mse": 0.1872391488453939,
+          "rank_interaction": -0.009253666066287483,
+          "rank_p_value": 0.4615025646475097,
+          "tertile_arr": [
+            0.017915483312184066,
+            0.007148533784083644,
+            0.0284348395546824
+          ]
+        },
+        {
+          "seed": 43,
+          "mean_arr": 0.02495652242532818,
+          "factual_mse": 0.1837189237856316,
+          "rank_interaction": -0.0009622188593200238,
+          "rank_p_value": 0.9375810415640828,
+          "tertile_arr": [
+            0.014730110775427963,
+            0.014769415040827849,
+            0.022649273120566527
+          ]
+        },
+        {
+          "seed": 44,
+          "mean_arr": 0.021804856145165565,
+          "factual_mse": 0.18347325973757925,
+          "rank_interaction": -0.023948409853317563,
+          "rank_p_value": 0.05294566949359959,
+          "tertile_arr": [
+            -0.0034325219367159487,
+            0.003012048192771122,
+            0.0491450151057401
+          ]
+        }
+      ],
+      "per_seed_summary": {
+        "mean_arr": {
+          "mean": 0.0230923072230667,
+          "standard_deviation": 0.0016531009426953892,
+          "minimum": 0.021804856145165565,
+          "maximum": 0.02495652242532818
+        },
+        "factual_mse": {
+          "mean": 0.18481044412286826,
+          "standard_deviation": 0.0021069035758762536,
+          "minimum": 0.18347325973757925,
+          "maximum": 0.1872391488453939
+        },
+        "rank_interaction": {
+          "mean": -0.01138809825964169,
+          "standard_deviation": 0.011640794418516011,
+          "minimum": -0.023948409853317563,
+          "maximum": -0.0009622188593200238
+        },
+        "rank_p_value": {
+          "mean": 0.4840097585683974,
+          "standard_deviation": 0.44274695449343854,
+          "minimum": 0.05294566949359959,
+          "maximum": 0.9375810415640828
+        }
+      },
+      "consensus": {
+        "mean_predicted_arr": 0.023092307223066696,
+        "benefit_sd": 0.010979758396512843,
+        "factual_mse": 0.18104201680709095,
+        "rank_interaction": {
+          "estimand": "randomized adverse-outcome interaction per one SD higher consensus benefit rank",
+          "estimate_on_adverse_outcome": 0.004242633977428344,
+          "robust_hc3_standard_error": 0.0125986516046155,
+          "ci95": [
+            -0.020450723167618035,
+            0.028935991122474726
+          ],
+          "p_value": 0.7363030910207256,
+          "direction_if_ranking_valid": "negative"
+        },
+        "top_third_check": {
+          "estimand": "randomized adverse-outcome interaction for consensus top benefit third",
+          "estimate_on_adverse_outcome": 0.00671844257098708,
+          "robust_hc3_standard_error": 0.027039544880404272,
+          "ci95": [
+            -0.046279065394605294,
+            0.05971595053657946
+          ],
+          "p_value": 0.8037728716990852,
+          "groups": [
+            {
+              "group": "lower_two_thirds",
+              "n": 3986,
+              "mean_predicted_arr": 0.017836995077351998,
+              "observed_randomized_arr": 0.01958215503416494,
+              "bootstrap_ci95": [
+                -0.010153562670575924,
+                0.050478292311190325
+              ]
+            },
+            {
+              "group": "top_third",
+              "n": 1992,
+              "mean_predicted_arr": 0.03360820793231309,
+              "observed_randomized_arr": 0.012863712463178412,
+              "bootstrap_ci95": [
+                -0.031604043486553546,
+                0.056423606380692055
+              ]
+            }
+          ],
+          "scope": "exploratory policy contrast; continuous rank interaction is primary"
+        },
+        "tertiles": [
+          {
+            "tertile": 1,
+            "n": 1993,
+            "control_n": 965,
+            "treated_n": 1028,
+            "mean_predicted_arr": 0.010960369274770362,
+            "observed_randomized_arr": 0.026664784984173684,
+            "bootstrap_ci95": [
+              -0.016751678393580716,
+              0.06991197254087614
+            ]
+          },
+          {
+            "tertile": 2,
+            "n": 1993,
+            "control_n": 1004,
+            "treated_n": 989,
+            "mean_predicted_arr": 0.024713620879933635,
+            "observed_randomized_arr": 0.014327925910110895,
+            "bootstrap_ci95": [
+              -0.02969391392972104,
+              0.05770044191283408
+            ]
+          },
+          {
+            "tertile": 3,
+            "n": 1992,
+            "control_n": 1029,
+            "treated_n": 963,
+            "mean_predicted_arr": 0.03360820793231309,
+            "observed_randomized_arr": 0.012863712463178412,
+            "bootstrap_ci95": [
+              -0.029856891577280664,
+              0.05538518478152283
+            ]
+          }
+        ]
+      },
+      "stability": {
+        "pairwise_rank_correlations": [
+          {
+            "seeds": [
+              42,
+              43
+            ],
+            "spearman": 0.12671314842153458
+          },
+          {
+            "seeds": [
+              42,
+              44
+            ],
+            "spearman": 0.14408020344502392
+          },
+          {
+            "seeds": [
+              43,
+              44
+            ],
+            "spearman": 0.1657963891767331
+          }
+        ],
+        "pairwise_top_tertile_jaccard": [
+          {
+            "seeds": [
+              42,
+              43
+            ],
+            "top_tertile_jaccard": 0.22471564709498923
+          },
+          {
+            "seeds": [
+              42,
+              44
+            ],
+            "top_tertile_jaccard": 0.23688295560384973
+          },
+          {
+            "seeds": [
+              43,
+              44
+            ],
+            "top_tertile_jaccard": 0.23191094619666047
+          }
+        ],
+        "mean_spearman": 0.14552991368109722,
+        "mean_top_tertile_jaccard": 0.23116984963183315
+      },
+      "sources": [
+        {
+          "seed": 42,
+          "predictions": "results/sandercock-nested-oof-logic-s-v1/nested_oof_predictions.npz",
+          "predictions_sha256": "b69351c13b3fe78cfe5507eb64f30d9bedc4ff40a8ead2c0c7eb883d67129350",
+          "summary": "paper/sandercock_nested_oof_logic_s.json",
+          "summary_sha256": "d21da5a071e80edc36257ce430b39c272fe9ef3d3a02c4c1ed828dbdc43429d8"
+        },
+        {
+          "seed": 43,
+          "predictions": "results/sandercock-nested-oof-logic-s-seed43-v1/nested_oof_predictions.npz",
+          "predictions_sha256": "02a3f06d41df3513e01184eb181a67faad4f66fcafe1198a16d4b6026f934dfd",
+          "summary": "paper/sandercock_nested_oof_logic_s_seed43.json",
+          "summary_sha256": "a0ad9ca1a4c69d823e788f5be4c794fa0dc1fd12b7ca8b7afe685a24b5bc8207"
+        },
+        {
+          "seed": 44,
+          "predictions": "results/sandercock-nested-oof-logic-s-seed44-v1/nested_oof_predictions.npz",
+          "predictions_sha256": "4f426e54d2864744e67044662e74a89a91631e0039a44cc391f67a5f3e8b0d45",
+          "summary": "paper/sandercock_nested_oof_logic_s_seed44.json",
+          "summary_sha256": "46c1640c697243491fc68417683fd9eb3c40237ba1cd92840cebefcf36daba7e"
+        }
+      ]
+    },
+    "logic_forced_correction": {
+      "label": "Logic-S + forced correction",
+      "per_seed": [
+        {
+          "seed": 42,
+          "mean_arr": 0.021883801118302557,
+          "factual_mse": 0.18614152733447006,
+          "rank_interaction": -0.02116332102307742,
+          "rank_p_value": 0.09329688705548293,
+          "tertile_arr": [
+            -0.0001934411364666877,
+            0.02062595789303856,
+            0.02890433031218531
+          ]
+        },
+        {
+          "seed": 43,
+          "mean_arr": 0.024868030061204995,
+          "factual_mse": 0.18538002588706579,
+          "rank_interaction": -0.01786518769159033,
+          "rank_p_value": 0.15183959753313492,
+          "tertile_arr": [
+            -0.0008544424964229691,
+            0.01105667452972836,
+            0.041300957493108914
+          ]
+        },
+        {
+          "seed": 44,
+          "mean_arr": 0.02297910474138655,
+          "factual_mse": 0.18444765240967703,
+          "rank_interaction": -0.014323367693389386,
+          "rank_p_value": 0.2608531209959646,
+          "tertile_arr": [
+            0.009739102056603444,
+            0.0009006673814180299,
+            0.041241685144124185
+          ]
+        }
+      ],
+      "per_seed_summary": {
+        "mean_arr": {
+          "mean": 0.0232436453069647,
+          "standard_deviation": 0.0015095999069427162,
+          "minimum": 0.021883801118302557,
+          "maximum": 0.024868030061204995
+        },
+        "factual_mse": {
+          "mean": 0.18532306854373762,
+          "standard_deviation": 0.0008483726595252236,
+          "minimum": 0.18444765240967703,
+          "maximum": 0.18614152733447006
+        },
+        "rank_interaction": {
+          "mean": -0.017783958802685712,
+          "standard_deviation": 0.0034207000727003406,
+          "minimum": -0.02116332102307742,
+          "maximum": -0.014323367693389386
+        },
+        "rank_p_value": {
+          "mean": 0.1686632018615275,
+          "standard_deviation": 0.08503556979304652,
+          "minimum": 0.09329688705548293,
+          "maximum": 0.2608531209959646
+        }
+      },
+      "consensus": {
+        "mean_predicted_arr": 0.023243645306964697,
+        "benefit_sd": 0.04010556089793265,
+        "factual_mse": 0.1800069787331986,
+        "rank_interaction": {
+          "estimand": "randomized adverse-outcome interaction per one SD higher consensus benefit rank",
+          "estimate_on_adverse_outcome": -0.01385597584475532,
+          "robust_hc3_standard_error": 0.012526309737779484,
+          "ci95": [
+            -0.03840754293080311,
+            0.01069559124129247
+          ],
+          "p_value": 0.26866165795586605,
+          "direction_if_ranking_valid": "negative"
+        },
+        "top_third_check": {
+          "estimand": "randomized adverse-outcome interaction for consensus top benefit third",
+          "estimate_on_adverse_outcome": -0.0434043191226123,
+          "robust_hc3_standard_error": 0.02695612143933913,
+          "ci95": [
+            -0.096238317143717,
+            0.009429678898492395
+          ],
+          "p_value": 0.10735766350612182,
+          "groups": [
+            {
+              "group": "lower_two_thirds",
+              "n": 3986,
+              "mean_predicted_arr": 0.0039373250887620075,
+              "observed_randomized_arr": 0.002247646530765368,
+              "bootstrap_ci95": [
+                -0.028713671840081126,
+                0.032939076087846124
+              ]
+            },
+            {
+              "group": "top_third",
+              "n": 1992,
+              "mean_predicted_arr": 0.06187566959901086,
+              "observed_randomized_arr": 0.04565196565337748,
+              "bootstrap_ci95": [
+                0.002022200261179508,
+                0.08837342624198943
+              ]
+            }
+          ],
+          "scope": "exploratory policy contrast; continuous rank interaction is primary"
+        },
+        "tertiles": [
+          {
+            "tertile": 1,
+            "n": 1993,
+            "control_n": 1009,
+            "treated_n": 984,
+            "mean_predicted_arr": -0.009776977842964904,
+            "observed_randomized_arr": 0.012340158089390596,
+            "bootstrap_ci95": [
+              -0.03080570092742557,
+              0.0546970054066249
+            ]
+          },
+          {
+            "tertile": 2,
+            "n": 1993,
+            "control_n": 1012,
+            "treated_n": 981,
+            "mean_predicted_arr": 0.01765162802048892,
+            "observed_randomized_arr": -0.0076674201125737085,
+            "bootstrap_ci95": [
+              -0.04997124213817466,
+              0.03532309029666435
+            ]
+          },
+          {
+            "tertile": 3,
+            "n": 1992,
+            "control_n": 977,
+            "treated_n": 1015,
+            "mean_predicted_arr": 0.06187566959901086,
+            "observed_randomized_arr": 0.04565196565337748,
+            "bootstrap_ci95": [
+              0.0019573339518280664,
+              0.08866793390846617
+            ]
+          }
+        ]
+      },
+      "stability": {
+        "pairwise_rank_correlations": [
+          {
+            "seeds": [
+              42,
+              43
+            ],
+            "spearman": 0.37774441459905916
+          },
+          {
+            "seeds": [
+              42,
+              44
+            ],
+            "spearman": 0.30232869741456764
+          },
+          {
+            "seeds": [
+              43,
+              44
+            ],
+            "spearman": 0.32579895958680294
+          }
+        ],
+        "pairwise_top_tertile_jaccard": [
+          {
+            "seeds": [
+              42,
+              43
+            ],
+            "top_tertile_jaccard": 0.3414141414141414
+          },
+          {
+            "seeds": [
+              42,
+              44
+            ],
+            "top_tertile_jaccard": 0.30665792062971464
+          },
+          {
+            "seeds": [
+              43,
+              44
+            ],
+            "top_tertile_jaccard": 0.33601609657947684
+          }
+        ],
+        "mean_spearman": 0.33529069053347654,
+        "mean_top_tertile_jaccard": 0.3280293862077776
+      },
+      "sources": [
+        {
+          "seed": 42,
+          "predictions": "results/sandercock-nested-oof-logic-s-v1/nested_oof_predictions.npz",
+          "predictions_sha256": "b69351c13b3fe78cfe5507eb64f30d9bedc4ff40a8ead2c0c7eb883d67129350",
+          "summary": "paper/sandercock_nested_oof_logic_s.json",
+          "summary_sha256": "d21da5a071e80edc36257ce430b39c272fe9ef3d3a02c4c1ed828dbdc43429d8"
+        },
+        {
+          "seed": 43,
+          "predictions": "results/sandercock-nested-oof-logic-s-seed43-v1/nested_oof_predictions.npz",
+          "predictions_sha256": "02a3f06d41df3513e01184eb181a67faad4f66fcafe1198a16d4b6026f934dfd",
+          "summary": "paper/sandercock_nested_oof_logic_s_seed43.json",
+          "summary_sha256": "a0ad9ca1a4c69d823e788f5be4c794fa0dc1fd12b7ca8b7afe685a24b5bc8207"
+        },
+        {
+          "seed": 44,
+          "predictions": "results/sandercock-nested-oof-logic-s-seed44-v1/nested_oof_predictions.npz",
+          "predictions_sha256": "4f426e54d2864744e67044662e74a89a91631e0039a44cc391f67a5f3e8b0d45",
+          "summary": "paper/sandercock_nested_oof_logic_s_seed44.json",
+          "summary_sha256": "46c1640c697243491fc68417683fd9eb3c40237ba1cd92840cebefcf36daba7e"
+        }
+      ]
+    },
+    "restricted_sr": {
+      "label": "Restricted SR",
+      "per_seed": [
+        {
+          "seed": 42,
+          "mean_arr": 0.02647423710591307,
+          "factual_mse": 0.1787035415603688,
+          "rank_interaction": 0.0010376647957346895,
+          "rank_p_value": 0.933966116826688,
+          "tertile_arr": [
+            0.03249804070893092,
+            -0.0002926174632084111,
+            0.020887378750282015
+          ]
+        },
+        {
+          "seed": 43,
+          "mean_arr": 0.025327732872360908,
+          "factual_mse": 0.18002787519325114,
+          "rank_interaction": -0.030258889779342418,
+          "rank_p_value": 0.016556324307947495,
+          "tertile_arr": [
+            -0.011416858878156466,
+            0.0020529052040237916,
+            0.0596148887653396
+          ]
+        },
+        {
+          "seed": 44,
+          "mean_arr": 0.02604212049210589,
+          "factual_mse": 0.17893927802770018,
+          "rank_interaction": -0.021300390988548686,
+          "rank_p_value": 0.08273764309897787,
+          "tertile_arr": [
+            -0.004589096138391979,
+            0.01515756366055765,
+            0.04134516033523272
+          ]
+        }
+      ],
+      "per_seed_summary": {
+        "mean_arr": {
+          "mean": 0.025948030156793287,
+          "standard_deviation": 0.0005790144495499974,
+          "minimum": 0.025327732872360908,
+          "maximum": 0.02647423710591307
+        },
+        "factual_mse": {
+          "mean": 0.1792235649271067,
+          "standard_deviation": 0.0007064553585871273,
+          "minimum": 0.1787035415603688,
+          "maximum": 0.18002787519325114
+        },
+        "rank_interaction": {
+          "mean": -0.01684053865738547,
+          "standard_deviation": 0.016117887398152755,
+          "minimum": -0.030258889779342418,
+          "maximum": 0.0010376647957346895
+        },
+        "rank_p_value": {
+          "mean": 0.3444200280778711,
+          "standard_deviation": 0.5116331056611768,
+          "minimum": 0.016556324307947495,
+          "maximum": 0.933966116826688
+        }
+      },
+      "consensus": {
+        "mean_predicted_arr": 0.025948030156793287,
+        "benefit_sd": 0.03055344711973209,
+        "factual_mse": 0.1783019490068533,
+        "rank_interaction": {
+          "estimand": "randomized adverse-outcome interaction per one SD higher consensus benefit rank",
+          "estimate_on_adverse_outcome": -0.014929980938851097,
+          "robust_hc3_standard_error": 0.012475276150923047,
+          "ci95": [
+            -0.03938152219466027,
+            0.009521560316958076
+          ],
+          "p_value": 0.23139794267712543,
+          "direction_if_ranking_valid": "negative"
+        },
+        "top_third_check": {
+          "estimand": "randomized adverse-outcome interaction for consensus top benefit third",
+          "estimate_on_adverse_outcome": -0.05357099398356152,
+          "robust_hc3_standard_error": 0.02709627263700384,
+          "ci95": [
+            -0.10667968835208905,
+            -0.0004622996150339953
+          ],
+          "p_value": 0.048034693303115494,
+          "groups": [
+            {
+              "group": "lower_two_thirds",
+              "n": 3986,
+              "mean_predicted_arr": 0.00843189323697718,
+              "observed_randomized_arr": -0.0013066633030786035,
+              "bootstrap_ci95": [
+                -0.03050517516715339,
+                0.028839745928258442
+              ]
+            },
+            {
+              "group": "top_third",
+              "n": 1992,
+              "mean_predicted_arr": 0.06099789047927672,
+              "observed_randomized_arr": 0.05226433068048364,
+              "bootstrap_ci95": [
+                0.009090386738103707,
+                0.09444111228156832
+              ]
+            }
+          ],
+          "scope": "exploratory policy contrast; continuous rank interaction is primary"
+        },
+        "tertiles": [
+          {
+            "tertile": 1,
+            "n": 1993,
+            "control_n": 978,
+            "treated_n": 1015,
+            "mean_predicted_arr": -0.0043307943284430234,
+            "observed_randomized_arr": 0.010455639840027398,
+            "bootstrap_ci95": [
+              -0.031185514823657473,
+              0.050836405854916444
+            ]
+          },
+          {
+            "tertile": 2,
+            "n": 1993,
+            "control_n": 1025,
+            "treated_n": 968,
+            "mean_predicted_arr": 0.021194580802397382,
+            "observed_randomized_arr": -0.007723241281999638,
+            "bootstrap_ci95": [
+              -0.05140173352146746,
+              0.03618121346502712
+            ]
+          },
+          {
+            "tertile": 3,
+            "n": 1992,
+            "control_n": 995,
+            "treated_n": 997,
+            "mean_predicted_arr": 0.06099789047927672,
+            "observed_randomized_arr": 0.05226433068048364,
+            "bootstrap_ci95": [
+              0.008103556901861408,
+              0.09641497356390782
+            ]
+          }
+        ]
+      },
+      "stability": {
+        "pairwise_rank_correlations": [
+          {
+            "seeds": [
+              42,
+              43
+            ],
+            "spearman": 0.5127875986351659
+          },
+          {
+            "seeds": [
+              42,
+              44
+            ],
+            "spearman": 0.5896632206962374
+          },
+          {
+            "seeds": [
+              43,
+              44
+            ],
+            "spearman": 0.563591128414252
+          }
+        ],
+        "pairwise_top_tertile_jaccard": [
+          {
+            "seeds": [
+              42,
+              43
+            ],
+            "top_tertile_jaccard": 0.4647058823529412
+          },
+          {
+            "seeds": [
+              42,
+              44
+            ],
+            "top_tertile_jaccard": 0.4949343339587242
+          },
+          {
+            "seeds": [
+              43,
+              44
+            ],
+            "top_tertile_jaccard": 0.5079485238455715
+          }
+        ],
+        "mean_spearman": 0.5553473159152184,
+        "mean_top_tertile_jaccard": 0.48919624671907896
+      },
+      "sources": [
+        {
+          "seed": 42,
+          "predictions": "results/sandercock-oof-baselines-v1/oof_predictions.npz",
+          "predictions_sha256": "e33a09b174e0d965b4b4a60c80da0687e9bda119fdc87a56d2414ddbc68e126b",
+          "summary": "paper/sandercock_oof_baselines.json",
+          "summary_sha256": "312c26b18aa9dc1a1504fd95f330ec9a8e73a3a16409c25a989f0f2f56293982"
+        },
+        {
+          "seed": 43,
+          "predictions": "results/sandercock-oof-baselines-seed43-v1/oof_predictions.npz",
+          "predictions_sha256": "09c52586cf7e438902c591fe580b6b0d9d1586891d8740884d9f8ff31bdd39f1",
+          "summary": "paper/sandercock_oof_baselines_seed43.json",
+          "summary_sha256": "1cea261fb3c610dfc21d983b9eed937d96f09ed550d740b9ec4c2bdb6401af05"
+        },
+        {
+          "seed": 44,
+          "predictions": "results/sandercock-oof-baselines-seed44-v1/oof_predictions.npz",
+          "predictions_sha256": "02a19426fb637771fcf37def26425a5b1b2b4eb8e7bd70b32f560b3a262e043e",
+          "summary": "paper/sandercock_oof_baselines_seed44.json",
+          "summary_sha256": "a78e7dd063639b4d61f1ed25692e7145c0bb4fc85b6b796c95b20ac63835f350"
+        }
+      ]
+    },
+    "s_random_forest": {
+      "label": "S-RF",
+      "per_seed": [
+        {
+          "seed": 42,
+          "mean_arr": 0.029339077184050828,
+          "factual_mse": 0.1808336599114692,
+          "rank_interaction": -0.023487348962461865,
+          "rank_p_value": 0.06963098103766982,
+          "tertile_arr": [
+            -0.014576827769607337,
+            0.0227126970874022,
+            0.03805063071741965
+          ]
+        },
+        {
+          "seed": 43,
+          "mean_arr": 0.03144389318410856,
+          "factual_mse": 0.1824585284082827,
+          "rank_interaction": -0.007438289582657874,
+          "rank_p_value": 0.5660276258341521,
+          "tertile_arr": [
+            0.01809480630698701,
+            -0.006513672662741055,
+            0.040341389728096644
+          ]
+        },
+        {
+          "seed": 44,
+          "mean_arr": 0.030147752486973566,
+          "factual_mse": 0.18110490613077293,
+          "rank_interaction": -0.019039187763007604,
+          "rank_p_value": 0.1403939762598278,
+          "tertile_arr": [
+            -0.004216653766769829,
+            0.01219309310126837,
+            0.04297583081570999
+          ]
+        }
+      ],
+      "per_seed_summary": {
+        "mean_arr": {
+          "mean": 0.030310240951710987,
+          "standard_deviation": 0.0010617742106513524,
+          "minimum": 0.029339077184050828,
+          "maximum": 0.03144389318410856
+        },
+        "factual_mse": {
+          "mean": 0.18146569815017496,
+          "standard_deviation": 0.0008704467639852327,
+          "minimum": 0.1808336599114692,
+          "maximum": 0.1824585284082827
+        },
+        "rank_interaction": {
+          "mean": -0.016654942102709114,
+          "standard_deviation": 0.008285924647895838,
+          "minimum": -0.023487348962461865,
+          "maximum": -0.007438289582657874
+        },
+        "rank_p_value": {
+          "mean": 0.2586841943772166,
+          "standard_deviation": 0.26850854552135917,
+          "minimum": 0.06963098103766982,
+          "maximum": 0.5660276258341521
+        }
+      },
+      "consensus": {
+        "mean_predicted_arr": 0.030310240951710983,
+        "benefit_sd": 0.06766099187186825,
+        "factual_mse": 0.18047195394081997,
+        "rank_interaction": {
+          "estimand": "randomized adverse-outcome interaction per one SD higher consensus benefit rank",
+          "estimate_on_adverse_outcome": -0.0159896472904301,
+          "robust_hc3_standard_error": 0.012936964114824,
+          "ci95": [
+            -0.041346096955485134,
+            0.00936680237462494
+          ],
+          "p_value": 0.2164712164263599,
+          "direction_if_ranking_valid": "negative"
+        },
+        "top_third_check": {
+          "estimand": "randomized adverse-outcome interaction for consensus top benefit third",
+          "estimate_on_adverse_outcome": -0.04093095822904081,
+          "robust_hc3_standard_error": 0.0270966835653445,
+          "ci95": [
+            -0.09404045801711602,
+            0.01217854155903441
+          ],
+          "p_value": 0.13090254965950024,
+          "groups": [
+            {
+              "group": "lower_two_thirds",
+              "n": 3986,
+              "mean_predicted_arr": -0.006746596785873941,
+              "observed_randomized_arr": 0.00182732853432932,
+              "bootstrap_ci95": [
+                -0.028076225488714718,
+                0.032294493535850476
+              ]
+            },
+            {
+              "group": "top_third",
+              "n": 1992,
+              "mean_predicted_arr": 0.10446112208725992,
+              "observed_randomized_arr": 0.04275828676337079,
+              "bootstrap_ci95": [
+                -0.0005758367462223349,
+                0.08609286420400662
+              ]
+            }
+          ],
+          "scope": "exploratory policy contrast; continuous rank interaction is primary"
+        },
+        "tertiles": [
+          {
+            "tertile": 1,
+            "n": 1993,
+            "control_n": 1008,
+            "treated_n": 985,
+            "mean_predicted_arr": -0.037941336313589556,
+            "observed_randomized_arr": -0.005985617597292769,
+            "bootstrap_ci95": [
+              -0.047791273869954076,
+              0.03616751269035534
+            ]
+          },
+          {
+            "tertile": 2,
+            "n": 1993,
+            "control_n": 1020,
+            "treated_n": 973,
+            "mean_predicted_arr": 0.024448142741841684,
+            "observed_randomized_arr": 0.00934747999919383,
+            "bootstrap_ci95": [
+              -0.03282668822924853,
+              0.05161434717772004
+            ]
+          },
+          {
+            "tertile": 3,
+            "n": 1992,
+            "control_n": 970,
+            "treated_n": 1022,
+            "mean_predicted_arr": 0.10446112208725992,
+            "observed_randomized_arr": 0.04275828676337079,
+            "bootstrap_ci95": [
+              -0.0011875844816107138,
+              0.08696642927754349
+            ]
+          }
+        ]
+      },
+      "stability": {
+        "pairwise_rank_correlations": [
+          {
+            "seeds": [
+              42,
+              43
+            ],
+            "spearman": 0.7363893286315542
+          },
+          {
+            "seeds": [
+              42,
+              44
+            ],
+            "spearman": 0.7439118818202287
+          },
+          {
+            "seeds": [
+              43,
+              44
+            ],
+            "spearman": 0.7346875201917522
+          }
+        ],
+        "pairwise_top_tertile_jaccard": [
+          {
+            "seeds": [
+              42,
+              43
+            ],
+            "top_tertile_jaccard": 0.5483870967741935
+          },
+          {
+            "seeds": [
+              42,
+              44
+            ],
+            "top_tertile_jaccard": 0.5483870967741935
+          },
+          {
+            "seeds": [
+              43,
+              44
+            ],
+            "top_tertile_jaccard": 0.5453840186190846
+          }
+        ],
+        "mean_spearman": 0.7383295768811783,
+        "mean_top_tertile_jaccard": 0.5473860707224906
+      },
+      "sources": [
+        {
+          "seed": 42,
+          "predictions": "results/sandercock-oof-baselines-v1/oof_predictions.npz",
+          "predictions_sha256": "e33a09b174e0d965b4b4a60c80da0687e9bda119fdc87a56d2414ddbc68e126b",
+          "summary": "paper/sandercock_oof_baselines.json",
+          "summary_sha256": "312c26b18aa9dc1a1504fd95f330ec9a8e73a3a16409c25a989f0f2f56293982"
+        },
+        {
+          "seed": 43,
+          "predictions": "results/sandercock-oof-baselines-seed43-v1/oof_predictions.npz",
+          "predictions_sha256": "09c52586cf7e438902c591fe580b6b0d9d1586891d8740884d9f8ff31bdd39f1",
+          "summary": "paper/sandercock_oof_baselines_seed43.json",
+          "summary_sha256": "1cea261fb3c610dfc21d983b9eed937d96f09ed550d740b9ec4c2bdb6401af05"
+        },
+        {
+          "seed": 44,
+          "predictions": "results/sandercock-oof-baselines-seed44-v1/oof_predictions.npz",
+          "predictions_sha256": "02a19426fb637771fcf37def26425a5b1b2b4eb8e7bd70b32f560b3a262e043e",
+          "summary": "paper/sandercock_oof_baselines_seed44.json",
+          "summary_sha256": "a78e7dd063639b4d61f1ed25692e7145c0bb4fc85b6b796c95b20ac63835f350"
+        }
+      ]
+    }
+  },
+  "n": 5978,
+  "randomized_full_cohort_arr": 0.01681904267274381
+}

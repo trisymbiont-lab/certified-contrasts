@@ -1,0 +1,306 @@
+{
+  "complete": true,
+  "n": 60,
+  "records": [
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_001.json",
+      "sha256": "e0e3ebb4a18cdf64cf08104295ab0e10365de0065d44183b0b0b18dce4af7e0d",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_002.json",
+      "sha256": "a97b7294403a56b35e6e389f4cf65f14dd8117a9cf0e9b49db9f1bbeac577b30",
+      "verified_deletions": 83
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_003.json",
+      "sha256": "c59f22ea2161299d723e12379adb5ffd91f218e855045c2e76bd82e91fbd89b3",
+      "verified_deletions": 72
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_004.json",
+      "sha256": "2e0e0ada10b218ddb938dec8e987c20a8627c7f4c2702c3e33c36992336c4c33",
+      "verified_deletions": 136
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_005.json",
+      "sha256": "adf33e9de859088fd2dd08d4e7cfd81297534a082cd24e315550951751bddfa4",
+      "verified_deletions": 52
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_006.json",
+      "sha256": "f13d2da936ff2fbd31fdd8e7fddd69a64e9f20ea697a4d7dc7a88ccef7720022",
+      "verified_deletions": 45
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_007.json",
+      "sha256": "ba1a5846f2dfda60da560b778a98e646e7a926017459d78c10c6ad1a176808d1",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_008.json",
+      "sha256": "8a016c9b71b34e2f79a40a70367f2acd5950ba2fba779dba6ead7aa2d38b134f",
+      "verified_deletions": 68
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_009.json",
+      "sha256": "f6834ba5e42f6902ee4bb4a32b538b21d93a33037060846c9d0e99e9fd2b9b03",
+      "verified_deletions": 76
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_010.json",
+      "sha256": "0191ca72f7925a1d54a692611ee316a1c4079d7255f278306bb671ddb3233c9b",
+      "verified_deletions": 92
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_011.json",
+      "sha256": "61ee62596404ee6ee082634fe762e0241cb0fa7c660161922e5e02c1d1a9000c",
+      "verified_deletions": 90
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_012.json",
+      "sha256": "3d8efff54fddcaf5541eef94ee14f62ea0f738ee2d672a500427d7a0aeccafd3",
+      "verified_deletions": 82
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_013.json",
+      "sha256": "88e836959d9be1f497c0c763b38e7eefa64dc0ee01e7f2e63e1c925c1ed6e940",
+      "verified_deletions": 92
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_014.json",
+      "sha256": "e8623222bd2a9f238d922c69661c7960a8db564744b3e096446e12aec8a21bf9",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_015.json",
+      "sha256": "f17081762e480a24860d42f699e10b66c970032499f4e63e6a5fd554f3f7ed02",
+      "verified_deletions": 99
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_016.json",
+      "sha256": "30f879f87d93b6f27c23c9bba869c7ce622b5b30a1cf081048a3730b58ad88e8",
+      "verified_deletions": 49
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_017.json",
+      "sha256": "0a0bca4e4f1a40fb1efc3345eefe099dd82575a6dd3b0fc2dbfb6d6b97d07fa3",
+      "verified_deletions": 103
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_018.json",
+      "sha256": "d4274c25f7ec547e30029ca937a6265ebced90387ac585139dc773d915620baa",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_019.json",
+      "sha256": "33f5d851d1ccfa7209a82da0f33c151cbc6843be1629d6da3d7b8dcb4fc0c903",
+      "verified_deletions": 42
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_020.json",
+      "sha256": "4b1d82601ad6699ed0dd26674b7a1e68cdd144dadf83cd8437bdc1e165527564",
+      "verified_deletions": 96
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_021.json",
+      "sha256": "f2abb9743247ab4806d36461679c1f1c13725da37e1f1c50f9a9b968ab873d44",
+      "verified_deletions": 84
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_022.json",
+      "sha256": "91c0ffb4b338e907e9f94eb1256a4dfc69a4fb151adfe1fa30b892f0a84a375b",
+      "verified_deletions": 95
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_023.json",
+      "sha256": "cabbf0323aeb91eef7693d9c1df6aef6c5cd211e21dc7514ad49fce84440780b",
+      "verified_deletions": 72
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_024.json",
+      "sha256": "b622bf3cab7530211dc773b1208617ef8d55109495eb8617d5508822074927d3",
+      "verified_deletions": 93
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_025.json",
+      "sha256": "49561a733bc694ad5619b544f950c43be8e128019b4896802483f4359cef71c0",
+      "verified_deletions": 76
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_026.json",
+      "sha256": "cf8a2a303b990614deff176793a1cc0bb287eda68a934a54d254469f61f75709",
+      "verified_deletions": 96
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_027.json",
+      "sha256": "3173c36c4b26565964c2896dc02549067e82d50209b35d0f7798df447bb4d6f4",
+      "verified_deletions": 86
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_028.json",
+      "sha256": "affa007fd8aab8a51d08fd0476bd02f6ac6472f1940498cda7bae7b6a506a85c",
+      "verified_deletions": 65
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_029.json",
+      "sha256": "9dbe10f54d923daf23ab93f0776afe20a766756ccd7871b21f6c412b5aac24f3",
+      "verified_deletions": 81
+    },
+    {
+      "file": "results/certification-rational-30-v1/s_ihdp_sim_030.json",
+      "sha256": "a88f298f4709b0fefc4836f88a843ace562961d95993acd43b97267015a8740c",
+      "verified_deletions": 92
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_001.json",
+      "sha256": "53e6e6505c83760cebe535d80ff86a236be05e5a8cd8d59176258c5d91b688ce",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_002.json",
+      "sha256": "b12025944e819d794ad8f3d13ab2fbb2a9e4534883a44ab19b37610f68bcac17",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_003.json",
+      "sha256": "bd2f0c22495e8a89800201f16f2a8505f4a62cfea7d06a4266f6aef4df8b232d",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_004.json",
+      "sha256": "914a73399e7de2f2382b46bb5e571016554b1a7240dd39037436d7ac87787d7f",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_005.json",
+      "sha256": "96ee4adac5e5c2ac87a6e03a2295843e3ab411e7383379704a5141aa65213a56",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_006.json",
+      "sha256": "52ac4f02c3662887cd0acd822c5e22adf8f73c4badf0ba62b4d67d6b126da444",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_007.json",
+      "sha256": "440ab678bc0ba940146c3ad15dd945abd812e6e44732a94bfef4f0bd098fd046",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_008.json",
+      "sha256": "51d683e88da95777b1be59593447370cb0096dc00f530a7f5965a7b122ddd7ec",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_009.json",
+      "sha256": "1558787115d4199afa6292b243f7a71084f132747bba88e9d6f49dfd787e1de2",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_010.json",
+      "sha256": "78bf066aa83d8f4892e54f2b97fd78a1bc0baebe3dd22e9cd1cbc6ec617ec61a",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_011.json",
+      "sha256": "173cd510613cb95df661b0e07b5df196e896bc8e42b33d1570f5599b8bb84f62",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_012.json",
+      "sha256": "479be515a820d04a32d3be5ef5fc03f852e3ef31e0f56a07d337ac83e6fa8d56",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_013.json",
+      "sha256": "157957d3e31470783636a21156f398874f7933feeb3adf736dc4ac6910e66896",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_014.json",
+      "sha256": "8a8a44c50580ab4ff40ba92924a4b0c732fbbcbb7b4ace1bcd1f6a37925bf6e8",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_015.json",
+      "sha256": "17e042de3c48be3dde8efdb5c3631ad70b91daecdc36562f7edec5a7ef8e16bf",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_016.json",
+      "sha256": "db09156ad46773303cb21f88d428fd2a9699fabfb3242208819bf80a24262640",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_017.json",
+      "sha256": "6a83139eb54603ae6f8ac6e1e1e18c956dabc7a07b49f77424adf8d387d5bef4",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_018.json",
+      "sha256": "aea06e63844e153cfbf64477a5b5ddf27145801e72cbfe65a5a994a1d6a902cb",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_019.json",
+      "sha256": "d1238aa28b25a3d5fafc52e0ecad77d987b4e2264baf3a99e10a97c82cc0de97",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_020.json",
+      "sha256": "a0b49e7d5f9bcba3a34bf0517582be94aa903270d66b0d164f87b93ae8411d47",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_021.json",
+      "sha256": "fb95eb6bdf04552d1b6d9f7fdcd25dbecd739312eecdd5f31a5e860d23c959d9",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_022.json",
+      "sha256": "4e1fcd08e8ebe95897d78d38a5bbade5f6ca8e2a794b028d992b092dc8347df2",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_023.json",
+      "sha256": "f9a8bfc84cb96499233d4be41f23fcccb9b904d59492eb4a681991b6cfc9fe80",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_024.json",
+      "sha256": "4566edd8087c135441103f970c010a9128c2185b11f1a661c33d0f5c11eb389c",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_025.json",
+      "sha256": "9f68efaf54d7873752132386ca7d61b1bd9241adf741f86caa0be72a8b5bc31c",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_026.json",
+      "sha256": "2da7c107b385a0399a8d06d7d2fc1a63292c7fa69497604ca29c45fe04e7995f",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_027.json",
+      "sha256": "ccb8ad626c7a98b9bbc38904fa2ce77ef692fdee8ea257224586d8bd415b3062",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_028.json",
+      "sha256": "2fcf220d94254a7e3f7e3b20cb87ebd480bd08a77e94de3a9fb861d4db557129",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_029.json",
+      "sha256": "9d97c5b511f92a896b0e6ae7dfd8b4a064871f18011d17c0bb10ebfa5c61a9a3",
+      "verified_deletions": 0
+    },
+    {
+      "file": "results/certification-rational-30-v1/t_ihdp_sim_030.json",
+      "sha256": "6e041217801aeca89c6c1ce55fdd6443b3f6b02b5a9b92525b7eb295d19cbfb8",
+      "verified_deletions": 0
+    }
+  ]
+}

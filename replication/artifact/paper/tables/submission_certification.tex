@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Model size through the certification pipeline on the same \certN{} IHDP ensembles. Entries are medians [95\% bootstrap intervals]. Logic parameters count all fitted base circuits: three treatment-conditional circuits for S and six arm circuits for T. TARNet and DragonNet counts are for one submission-baseline fit on the same 25 input covariates; they are shown for scale and have no logical graph to certify. DragonNet with TARReg has the same 146,404-parameter architecture. Graph columns sum nodes across folds and arms, giving every Logic stage the same counting unit. Compiled precedes exact logical rewrites; Logical follows outcome-preserving simplification and arm specialization; Contrast adds zero-error cross-arm pruning. The accepted correction is retained outside the base graph.}
+\label{tab:submission-certification}
+\begin{tabular}{lrrrr}
+\toprule
+Model & \shortstack{Base\\params} & \shortstack{Compiled\\nodes} & \shortstack{Logical\\nodes} & \shortstack{Contrast\\nodes} \\
+\midrule
+Logic-S + correction (CF3) & 2,544 & \shortstack{671.5\\ \scriptsize [669.5, 674.5]} & \shortstack{409.0\\ \scriptsize [367.0, 450.0]} & \shortstack{96.5\\ \scriptsize [45.0, 185.0]} \\
+Logic-T + correction (CF3) & 4,896 & \shortstack{1325.0\\ \scriptsize [1319.5, 1329.5]} & \shortstack{695.0\\ \scriptsize [669.0, 720.5]} & \shortstack{695.0\\ \scriptsize [669.0, 720.5]} \\
+\midrule
+TARNet (single fit) & 146,229 & n/a & n/a & n/a \\
+DragonNet (single fit) & 146,404 & n/a & n/a & n/a \\
+\bottomrule
+\end{tabular}
+\end{table}

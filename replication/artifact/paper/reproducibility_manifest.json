@@ -1,0 +1,286 @@
+{
+  "included_artifacts": [
+    "figures/fig_extracted_dag.pdf",
+    "figures/fig_model_arms.pdf",
+    "figures/fig_model_deployment.pdf",
+    "figures/fig_model_dnf.pdf",
+    "figures/fig_model_pipeline.pdf",
+    "figures/fig_sandercock_case.pdf",
+    "figures/fig_sandercock_oof_ranking.pdf",
+    "figures/fig_worked_crossfit_contrast.pdf",
+    "tables/sandercock_formula.tex",
+    "tables/sandercock_oof_multiseed.tex",
+    "tables/submission_accuracy_ate_full.tex",
+    "tables/submission_accuracy_main.tex",
+    "tables/submission_acic_all.tex",
+    "tables/submission_certification.tex",
+    "tables/submission_certification_macros.tex",
+    "tables/submission_correction.tex",
+    "tables/submission_crf_accuracy.tex",
+    "tables/submission_crf_paired.tex",
+    "tables/submission_factorization.tex",
+    "tables/submission_full_support.tex",
+    "tables/submission_model_macros.tex",
+    "tables/submission_model_profiles.tex",
+    "tables/submission_model_roster.tex",
+    "tables/submission_modifier_recovery.tex",
+    "tables/submission_numeric_audit.tex",
+    "tables/submission_nw_ab.tex",
+    "tables/submission_nw_cd.tex",
+    "tables/submission_pruning_ablation.tex",
+    "tables/submission_sr_accuracy.tex",
+    "tables/submission_sr_paired.tex",
+    "tables/submission_sr_pilot.tex",
+    "tables/worked_crossfit_formula.tex"
+  ],
+  "artifacts_without_generator": [],
+  "authored_specifications": {
+    "tables/submission_model_profiles.tex": "Fixed configuration specification; values audited against model configurations."
+  },
+  "artifact_generators": {
+    "figures/fig_extracted_dag.pdf": [
+      "extracted_dag_figure.py"
+    ],
+    "figures/fig_model_arms.pdf": [
+      "make_model_figures.py"
+    ],
+    "figures/fig_model_deployment.pdf": [
+      "make_model_figures.py"
+    ],
+    "figures/fig_model_dnf.pdf": [
+      "make_model_figures.py"
+    ],
+    "figures/fig_model_pipeline.pdf": [
+      "make_model_figures.py"
+    ],
+    "figures/fig_sandercock_case.pdf": [
+      "final_paper_figures.py"
+    ],
+    "figures/fig_sandercock_oof_ranking.pdf": [
+      "final_paper_figures.py",
+      "sandercock_oof_multiseed_summary.py"
+    ],
+    "figures/fig_worked_crossfit_contrast.pdf": [
+      "worked_crossfit_contrast.py"
+    ],
+    "tables/sandercock_formula.tex": [
+      "sandercock_formula_table.py"
+    ],
+    "tables/sandercock_oof_multiseed.tex": [
+      "sandercock_oof_multiseed_summary.py"
+    ],
+    "tables/submission_accuracy_ate_full.tex": [
+      "submission_crf_summary.py",
+      "submission_evidence.py"
+    ],
+    "tables/submission_accuracy_main.tex": [
+      "submission_crf_summary.py",
+      "submission_evidence.py"
+    ],
+    "tables/submission_acic_all.tex": [
+      "submission_crf_summary.py",
+      "submission_tables.py"
+    ],
+    "tables/submission_certification.tex": [
+      "render_certification_table.py",
+      "submission_certification.py"
+    ],
+    "tables/submission_certification_macros.tex": [
+      "submission_certification.py",
+      "verify_submission.py"
+    ],
+    "tables/submission_correction.tex": [
+      "submission_tables.py"
+    ],
+    "tables/submission_crf_accuracy.tex": [
+      "submission_crf_summary.py"
+    ],
+    "tables/submission_crf_paired.tex": [
+      "submission_crf_summary.py"
+    ],
+    "tables/submission_factorization.tex": [
+      "submission_factorization.py"
+    ],
+    "tables/submission_full_support.tex": [
+      "submission_full_support.py"
+    ],
+    "tables/submission_model_macros.tex": [
+      "submission_tables.py"
+    ],
+    "tables/submission_model_roster.tex": [
+      "submission_tables.py"
+    ],
+    "tables/submission_modifier_recovery.tex": [
+      "submission_tables.py"
+    ],
+    "tables/submission_numeric_audit.tex": [
+      "submission_tables.py"
+    ],
+    "tables/submission_nw_ab.tex": [
+      "submission_crf_summary.py",
+      "submission_nw.py"
+    ],
+    "tables/submission_nw_cd.tex": [
+      "submission_crf_summary.py",
+      "submission_nw.py"
+    ],
+    "tables/submission_pruning_ablation.tex": [
+      "submission_pruning_ablation.py"
+    ],
+    "tables/submission_sr_accuracy.tex": [
+      "submission_sr_summary.py"
+    ],
+    "tables/submission_sr_paired.tex": [
+      "submission_sr_summary.py"
+    ],
+    "tables/submission_sr_pilot.tex": [
+      "submission_tables.py"
+    ],
+    "tables/worked_crossfit_formula.tex": [
+      "worked_crossfit_contrast.py"
+    ]
+  },
+  "core_scripts": [
+    "acic_sr_trial.py",
+    "acic_variance_decomposition.py",
+    "audit_certification_outcomes.py",
+    "build_replication_bundle.py",
+    "build_reproducibility_manifest.py",
+    "certificate_machine_check.py",
+    "certificate_milp_proof.py",
+    "certification_solver.py",
+    "certify_s_crossfit.py",
+    "certify_t_crossfit.py",
+    "check_acic_overlap_harm.py",
+    "check_certification_outcome_milp.py",
+    "check_contrast_ate.py",
+    "check_dnf_specification.py",
+    "check_new_claims.py",
+    "confounding_check.py",
+    "contrast_certification.py",
+    "corrected_system_additive_full.py",
+    "correction_extrapolation.py",
+    "cpi_factorial.py",
+    "crossfit_on_nie_wager.py",
+    "dr_matched_baselines.py",
+    "effect_gate_repair.py",
+    "effect_gate_table.py",
+    "extracted_dag_figure.py",
+    "factorial_table.py",
+    "figure_style.py",
+    "final_paper_figures.py",
+    "functional_vs_provenance.py",
+    "gate_evidence_diagnostic.py",
+    "gate_off_replay.py",
+    "make_certification_table.py",
+    "make_component_table.py",
+    "make_figures.py",
+    "make_model_figures.py",
+    "model_catalog.py",
+    "neural_on_nie_wager.py",
+    "nie_wager_setups.py",
+    "nie_wager_table.py",
+    "overlap_stratified_comparison.py",
+    "paper_results.py",
+    "propensity_residual_gate.py",
+    "rational_contrast.py",
+    "regime_results.py",
+    "render_certification_table.py",
+    "repair_alignment_runs.py",
+    "restricted_sr_trial.py",
+    "sandercock_final_centered_logic_s.py",
+    "sandercock_final_certificate.py",
+    "sandercock_final_rational_audit.py",
+    "sandercock_final_roles.py",
+    "sandercock_formula_table.py",
+    "sandercock_logic_s_sweep.py",
+    "sandercock_nested_oof_logic_s.py",
+    "sandercock_oof_baselines.py",
+    "sandercock_oof_logic_s.py",
+    "sandercock_oof_multiseed_summary.py",
+    "sandercock_patient_logic_review.py",
+    "submission_certification.py",
+    "submission_crf.py",
+    "submission_crf_summary.py",
+    "submission_evidence.py",
+    "submission_factorization.py",
+    "submission_full_support.py",
+    "submission_nw.py",
+    "submission_panel.py",
+    "submission_pruning_ablation.py",
+    "submission_sr_acic.py",
+    "submission_sr_nw.py",
+    "submission_sr_summary.py",
+    "submission_tables.py",
+    "summarize_certification_audit.py",
+    "symbolic_cate.py",
+    "symbolic_folds_ablation.py",
+    "symbolic_regression_runs.py",
+    "time_trial.py",
+    "variance_decomposition.py",
+    "verify_rational_certificates.py",
+    "verify_submission.py",
+    "weighted_contrast_pruning.py",
+    "worked_crossfit_contrast.py",
+    "worked_examples.py"
+  ],
+  "unreached_scripts": [
+    "benchmark_split_audit.py",
+    "build_clinical_review.py",
+    "certificate_milp_table.py",
+    "check_ate_routes.py",
+    "check_model_comparisons.py",
+    "compare_crossfit_certification.py",
+    "complete_matched_regime.py",
+    "continue_submission_certification.py",
+    "controlled_dgp.py",
+    "diagnose_s_crossfit_clamps.py",
+    "explanation_gap_table.py",
+    "final_scoreboard.py",
+    "finalize_acic_screen48.py",
+    "ihdp1000.py",
+    "ihdp1000_status.py",
+    "interpretable_baselines.py",
+    "make_ablation_table.py",
+    "make_capacity_macros.py",
+    "make_dgp_figure.py",
+    "make_division_of_labor.py",
+    "make_gap_figure.py",
+    "make_interpretable_table.py",
+    "make_model_roster.py",
+    "make_qhat_table.py",
+    "make_synthetic_tables.py",
+    "outcome_distribution_audit.py",
+    "plot_acic_sr_trial.py",
+    "plot_crossfit_certification.py",
+    "plot_restricted_sr_trial.py",
+    "quarantine_paper_results.py",
+    "regime_inversion_table.py",
+    "render_division_of_labor.py",
+    "robinson_recovery.py",
+    "run_submission_certification.py",
+    "sandercock_case_study_panel.py",
+    "sandercock_cutoff_patient_review.py",
+    "sandercock_final_case_figure.py",
+    "sandercock_heparin_base_probe.py",
+    "sandercock_partition_smoke.py",
+    "sandercock_preference_certificate.py",
+    "sandercock_preference_demo.py",
+    "sandercock_prior_heparin_audit.py",
+    "sandercock_small_logic_correction_sweep.py",
+    "submission_baselines.py",
+    "submission_baselines_nw.py",
+    "submission_sr_panel.py",
+    "summarize_acic_sr_trial.py",
+    "summarize_ihdp1000.py",
+    "summarize_restricted_sr_trial.py",
+    "summarize_s_crossfit_certification.py",
+    "summarize_t_crossfit_certification.py",
+    "summarize_time_trial.py",
+    "symbolic_macros.py",
+    "synthetic_partition_power_smoke.py",
+    "test_symbolic_translation.py",
+    "upgrade_ihdp1000_cpu_tail.py",
+    "upgrade_ihdp1000_speed.py"
+  ]
+}

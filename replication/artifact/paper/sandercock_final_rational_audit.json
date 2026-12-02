@@ -1,0 +1,826 @@
+{
+  "schema": "sandercock-base-rational-audit-v1",
+  "model": "Logic-S base",
+  "n": 5978,
+  "domain": {
+    "lower": "0",
+    "upper": "1",
+    "width": 46
+  },
+  "certificate_scope": "Exact rational rewriting and contrast pruning of archived exported DAGs; neural agreement checked numerically.",
+  "compiled_nodes_from_export_metadata": 76,
+  "serialized_input_nodes": 61,
+  "logical_nodes": 58,
+  "contrast_nodes": 58,
+  "exact_rational_contrast_error_bound": "0",
+  "deletions": [],
+  "observed_max_rewrite_pruning_gap": 2.220446049250313e-16,
+  "observed_max_neural_export_gap": 1.2185425335431432e-07,
+  "preclamp_observed_benefit_mean": 0.016386784706797015,
+  "preclamp_observed_benefit_sd": 6.199703607666717e-17,
+  "preclamp_constancy_scope": "Numerical evaluation of observed cohort profiles only, not a domain-wide certificate.",
+  "control_scale": "1.0",
+  "treated_scale": "1.0",
+  "control": {
+    "schema": "rational-contrast-dag-v1",
+    "root": "q52",
+    "nodes": [
+      {
+        "id": "q0",
+        "kind": "VAR",
+        "children": [],
+        "index": 33
+      },
+      {
+        "id": "q1",
+        "kind": "NEG",
+        "children": [
+          "q0"
+        ]
+      },
+      {
+        "id": "q2",
+        "kind": "DIL",
+        "children": [
+          "q1"
+        ],
+        "scalar": "11899737/33554432"
+      },
+      {
+        "id": "q3",
+        "kind": "NEG",
+        "children": [
+          "q2"
+        ]
+      },
+      {
+        "id": "q4",
+        "kind": "DIL",
+        "children": [
+          "q3"
+        ],
+        "scalar": "7742869/67108864"
+      },
+      {
+        "id": "q5",
+        "kind": "VAR",
+        "children": [],
+        "index": 1
+      },
+      {
+        "id": "q6",
+        "kind": "NEG",
+        "children": [
+          "q5"
+        ]
+      },
+      {
+        "id": "q7",
+        "kind": "DIL",
+        "children": [
+          "q6"
+        ],
+        "scalar": "1837103/2097152"
+      },
+      {
+        "id": "q8",
+        "kind": "VAR",
+        "children": [],
+        "index": 21
+      },
+      {
+        "id": "q9",
+        "kind": "NEG",
+        "children": [
+          "q8"
+        ]
+      },
+      {
+        "id": "q10",
+        "kind": "DIL",
+        "children": [
+          "q9"
+        ],
+        "scalar": "8281871/16777216"
+      },
+      {
+        "id": "q11",
+        "kind": "OSUM",
+        "children": [
+          "q7",
+          "q10",
+          "q6"
+        ]
+      },
+      {
+        "id": "q12",
+        "kind": "NEG",
+        "children": [
+          "q11"
+        ]
+      },
+      {
+        "id": "q13",
+        "kind": "DIL",
+        "children": [
+          "q12"
+        ],
+        "scalar": "4402923/8388608"
+      },
+      {
+        "id": "q14",
+        "kind": "VAR",
+        "children": [],
+        "index": 2
+      },
+      {
+        "id": "q15",
+        "kind": "NEG",
+        "children": [
+          "q14"
+        ]
+      },
+      {
+        "id": "q16",
+        "kind": "DIL",
+        "children": [
+          "q15"
+        ],
+        "scalar": "5033945/67108864"
+      },
+      {
+        "id": "q17",
+        "kind": "VAR",
+        "children": [],
+        "index": 32
+      },
+      {
+        "id": "q18",
+        "kind": "DIL",
+        "children": [
+          "q17"
+        ],
+        "scalar": "791257/8388608"
+      },
+      {
+        "id": "q19",
+        "kind": "OSUM",
+        "children": [
+          "q16",
+          "q18",
+          "q17"
+        ]
+      },
+      {
+        "id": "q20",
+        "kind": "NEG",
+        "children": [
+          "q19"
+        ]
+      },
+      {
+        "id": "q21",
+        "kind": "DIL",
+        "children": [
+          "q20"
+        ],
+        "scalar": "15352861/67108864"
+      },
+      {
+        "id": "q22",
+        "kind": "VAR",
+        "children": [],
+        "index": 25
+      },
+      {
+        "id": "q23",
+        "kind": "NEG",
+        "children": [
+          "q22"
+        ]
+      },
+      {
+        "id": "q24",
+        "kind": "DIL",
+        "children": [
+          "q23"
+        ],
+        "scalar": "13138751/33554432"
+      },
+      {
+        "id": "q25",
+        "kind": "VAR",
+        "children": [],
+        "index": 34
+      },
+      {
+        "id": "q26",
+        "kind": "NEG",
+        "children": [
+          "q25"
+        ]
+      },
+      {
+        "id": "q27",
+        "kind": "DIL",
+        "children": [
+          "q26"
+        ],
+        "scalar": "6554785/16777216"
+      },
+      {
+        "id": "q28",
+        "kind": "OSUM",
+        "children": [
+          "q24",
+          "q27"
+        ]
+      },
+      {
+        "id": "q29",
+        "kind": "NEG",
+        "children": [
+          "q28"
+        ]
+      },
+      {
+        "id": "q30",
+        "kind": "DIL",
+        "children": [
+          "q29"
+        ],
+        "scalar": "494481/2097152"
+      },
+      {
+        "id": "q31",
+        "kind": "VAR",
+        "children": [],
+        "index": 10
+      },
+      {
+        "id": "q32",
+        "kind": "DIL",
+        "children": [
+          "q31"
+        ],
+        "scalar": "10523803/16777216"
+      },
+      {
+        "id": "q33",
+        "kind": "VAR",
+        "children": [],
+        "index": 17
+      },
+      {
+        "id": "q34",
+        "kind": "DIL",
+        "children": [
+          "q33"
+        ],
+        "scalar": "323439/8388608"
+      },
+      {
+        "id": "q35",
+        "kind": "OSUM",
+        "children": [
+          "q32",
+          "q34",
+          "q33"
+        ]
+      },
+      {
+        "id": "q36",
+        "kind": "NEG",
+        "children": [
+          "q35"
+        ]
+      },
+      {
+        "id": "q37",
+        "kind": "DIL",
+        "children": [
+          "q36"
+        ],
+        "scalar": "11158861/67108864"
+      },
+      {
+        "id": "q38",
+        "kind": "VAR",
+        "children": [],
+        "index": 12
+      },
+      {
+        "id": "q39",
+        "kind": "DIL",
+        "children": [
+          "q38"
+        ],
+        "scalar": "3759445/8388608"
+      },
+      {
+        "id": "q40",
+        "kind": "VAR",
+        "children": [],
+        "index": 26
+      },
+      {
+        "id": "q41",
+        "kind": "DIL",
+        "children": [
+          "q40"
+        ],
+        "scalar": "1846321/4194304"
+      },
+      {
+        "id": "q42",
+        "kind": "OSUM",
+        "children": [
+          "q39",
+          "q41"
+        ]
+      },
+      {
+        "id": "q43",
+        "kind": "NEG",
+        "children": [
+          "q42"
+        ]
+      },
+      {
+        "id": "q44",
+        "kind": "DIL",
+        "children": [
+          "q43"
+        ],
+        "scalar": "12237895/67108864"
+      },
+      {
+        "id": "q45",
+        "kind": "CONST",
+        "children": [],
+        "value": "122464415/134217728"
+      },
+      {
+        "id": "q46",
+        "kind": "VAR",
+        "children": [],
+        "index": 37
+      },
+      {
+        "id": "q47",
+        "kind": "NEG",
+        "children": [
+          "q46"
+        ]
+      },
+      {
+        "id": "q48",
+        "kind": "DIL",
+        "children": [
+          "q47"
+        ],
+        "scalar": "6397481/16777216"
+      },
+      {
+        "id": "q49",
+        "kind": "NEG",
+        "children": [
+          "q48"
+        ]
+      },
+      {
+        "id": "q50",
+        "kind": "OPROD",
+        "children": [
+          "q45",
+          "q49"
+        ]
+      },
+      {
+        "id": "q51",
+        "kind": "DIL",
+        "children": [
+          "q50"
+        ],
+        "scalar": "6169681/67108864"
+      },
+      {
+        "id": "q52",
+        "kind": "OSUM",
+        "children": [
+          "q4",
+          "q13",
+          "q21",
+          "q30",
+          "q37",
+          "q44",
+          "q51"
+        ]
+      }
+    ]
+  },
+  "treated": {
+    "schema": "rational-contrast-dag-v1",
+    "root": "q52",
+    "nodes": [
+      {
+        "id": "q0",
+        "kind": "VAR",
+        "children": [],
+        "index": 37
+      },
+      {
+        "id": "q1",
+        "kind": "NEG",
+        "children": [
+          "q0"
+        ]
+      },
+      {
+        "id": "q2",
+        "kind": "DIL",
+        "children": [
+          "q1"
+        ],
+        "scalar": "6397481/16777216"
+      },
+      {
+        "id": "q3",
+        "kind": "NEG",
+        "children": [
+          "q2"
+        ]
+      },
+      {
+        "id": "q4",
+        "kind": "DIL",
+        "children": [
+          "q3"
+        ],
+        "scalar": "6169681/67108864"
+      },
+      {
+        "id": "q5",
+        "kind": "VAR",
+        "children": [],
+        "index": 1
+      },
+      {
+        "id": "q6",
+        "kind": "NEG",
+        "children": [
+          "q5"
+        ]
+      },
+      {
+        "id": "q7",
+        "kind": "DIL",
+        "children": [
+          "q6"
+        ],
+        "scalar": "1837103/2097152"
+      },
+      {
+        "id": "q8",
+        "kind": "VAR",
+        "children": [],
+        "index": 21
+      },
+      {
+        "id": "q9",
+        "kind": "NEG",
+        "children": [
+          "q8"
+        ]
+      },
+      {
+        "id": "q10",
+        "kind": "DIL",
+        "children": [
+          "q9"
+        ],
+        "scalar": "8281871/16777216"
+      },
+      {
+        "id": "q11",
+        "kind": "OSUM",
+        "children": [
+          "q7",
+          "q10",
+          "q6"
+        ]
+      },
+      {
+        "id": "q12",
+        "kind": "NEG",
+        "children": [
+          "q11"
+        ]
+      },
+      {
+        "id": "q13",
+        "kind": "DIL",
+        "children": [
+          "q12"
+        ],
+        "scalar": "4402923/8388608"
+      },
+      {
+        "id": "q14",
+        "kind": "VAR",
+        "children": [],
+        "index": 2
+      },
+      {
+        "id": "q15",
+        "kind": "NEG",
+        "children": [
+          "q14"
+        ]
+      },
+      {
+        "id": "q16",
+        "kind": "DIL",
+        "children": [
+          "q15"
+        ],
+        "scalar": "5033945/67108864"
+      },
+      {
+        "id": "q17",
+        "kind": "VAR",
+        "children": [],
+        "index": 32
+      },
+      {
+        "id": "q18",
+        "kind": "DIL",
+        "children": [
+          "q17"
+        ],
+        "scalar": "791257/8388608"
+      },
+      {
+        "id": "q19",
+        "kind": "OSUM",
+        "children": [
+          "q16",
+          "q18",
+          "q17"
+        ]
+      },
+      {
+        "id": "q20",
+        "kind": "NEG",
+        "children": [
+          "q19"
+        ]
+      },
+      {
+        "id": "q21",
+        "kind": "DIL",
+        "children": [
+          "q20"
+        ],
+        "scalar": "15352861/67108864"
+      },
+      {
+        "id": "q22",
+        "kind": "VAR",
+        "children": [],
+        "index": 25
+      },
+      {
+        "id": "q23",
+        "kind": "NEG",
+        "children": [
+          "q22"
+        ]
+      },
+      {
+        "id": "q24",
+        "kind": "DIL",
+        "children": [
+          "q23"
+        ],
+        "scalar": "13138751/33554432"
+      },
+      {
+        "id": "q25",
+        "kind": "VAR",
+        "children": [],
+        "index": 34
+      },
+      {
+        "id": "q26",
+        "kind": "NEG",
+        "children": [
+          "q25"
+        ]
+      },
+      {
+        "id": "q27",
+        "kind": "DIL",
+        "children": [
+          "q26"
+        ],
+        "scalar": "6554785/16777216"
+      },
+      {
+        "id": "q28",
+        "kind": "OSUM",
+        "children": [
+          "q24",
+          "q27"
+        ]
+      },
+      {
+        "id": "q29",
+        "kind": "NEG",
+        "children": [
+          "q28"
+        ]
+      },
+      {
+        "id": "q30",
+        "kind": "DIL",
+        "children": [
+          "q29"
+        ],
+        "scalar": "494481/2097152"
+      },
+      {
+        "id": "q31",
+        "kind": "VAR",
+        "children": [],
+        "index": 10
+      },
+      {
+        "id": "q32",
+        "kind": "DIL",
+        "children": [
+          "q31"
+        ],
+        "scalar": "10523803/16777216"
+      },
+      {
+        "id": "q33",
+        "kind": "VAR",
+        "children": [],
+        "index": 17
+      },
+      {
+        "id": "q34",
+        "kind": "DIL",
+        "children": [
+          "q33"
+        ],
+        "scalar": "323439/8388608"
+      },
+      {
+        "id": "q35",
+        "kind": "OSUM",
+        "children": [
+          "q32",
+          "q34",
+          "q33"
+        ]
+      },
+      {
+        "id": "q36",
+        "kind": "NEG",
+        "children": [
+          "q35"
+        ]
+      },
+      {
+        "id": "q37",
+        "kind": "DIL",
+        "children": [
+          "q36"
+        ],
+        "scalar": "11158861/67108864"
+      },
+      {
+        "id": "q38",
+        "kind": "VAR",
+        "children": [],
+        "index": 12
+      },
+      {
+        "id": "q39",
+        "kind": "DIL",
+        "children": [
+          "q38"
+        ],
+        "scalar": "3759445/8388608"
+      },
+      {
+        "id": "q40",
+        "kind": "VAR",
+        "children": [],
+        "index": 26
+      },
+      {
+        "id": "q41",
+        "kind": "DIL",
+        "children": [
+          "q40"
+        ],
+        "scalar": "1846321/4194304"
+      },
+      {
+        "id": "q42",
+        "kind": "OSUM",
+        "children": [
+          "q39",
+          "q41"
+        ]
+      },
+      {
+        "id": "q43",
+        "kind": "NEG",
+        "children": [
+          "q42"
+        ]
+      },
+      {
+        "id": "q44",
+        "kind": "DIL",
+        "children": [
+          "q43"
+        ],
+        "scalar": "12237895/67108864"
+      },
+      {
+        "id": "q45",
+        "kind": "CONST",
+        "children": [],
+        "value": "13223733/16777216"
+      },
+      {
+        "id": "q46",
+        "kind": "VAR",
+        "children": [],
+        "index": 33
+      },
+      {
+        "id": "q47",
+        "kind": "NEG",
+        "children": [
+          "q46"
+        ]
+      },
+      {
+        "id": "q48",
+        "kind": "DIL",
+        "children": [
+          "q47"
+        ],
+        "scalar": "11899737/33554432"
+      },
+      {
+        "id": "q49",
+        "kind": "NEG",
+        "children": [
+          "q48"
+        ]
+      },
+      {
+        "id": "q50",
+        "kind": "OPROD",
+        "children": [
+          "q45",
+          "q49"
+        ]
+      },
+      {
+        "id": "q51",
+        "kind": "DIL",
+        "children": [
+          "q50"
+        ],
+        "scalar": "7742869/67108864"
+      },
+      {
+        "id": "q52",
+        "kind": "OSUM",
+        "children": [
+          "q4",
+          "q13",
+          "q21",
+          "q30",
+          "q37",
+          "q44",
+          "q51"
+        ]
+      }
+    ]
+  },
+  "source_sha256": {
+    "results/sandercock-final-centered-logic-s-v1/certificate_program.json": "f8a78a7e5278e2e0507969ff10a60f8b0f277eebcfac6f8ebbb58060fcc8f3d7",
+    "results/sandercock-final-centered-logic-s-v1/predictions.npz": "2d4522d2eb2ba0471fbdfeb4dd96a893395519391213ac8fc2448a82d792d688",
+    "paper/reproducibility/sandercock_final_rational_audit.py": "b274294a1b493fbb06a36ac9008121d6e9cbfe2bcd736449361413c3a17bf630",
+    "paper/reproducibility/rational_contrast.py": "045376199b7d6aca97d02430dc95f9f0f61e0fc5fdca515fd34822cb45b986bb"
+  }
+}

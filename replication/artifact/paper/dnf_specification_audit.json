@@ -1,0 +1,57 @@
+{
+  "source": [
+    "network.py:LearnableMaskDNFBlock",
+    "units.py:SignedRieszAnd/RieszOr",
+    "dnf_sem.py:fit_rmv_dnf_node"
+  ],
+  "shared_defaults": {
+    "batch_size": 256,
+    "weight_decay": 0.0001,
+    "l1_weight": 0.0001,
+    "load_balance_weight": 0.01,
+    "selection_temperature": 0.5,
+    "clause_dropout": 0.0
+  },
+  "cases": [
+    {
+      "architecture": "S",
+      "clauses": 8,
+      "top_k": 2,
+      "input_dimension": 26,
+      "parameters": 424,
+      "max_forward_gap": 1.1102230246251565e-16,
+      "max_compiled_gap": 2.220446049250313e-16,
+      "unselected_logits_receive_gradient": true
+    },
+    {
+      "architecture": "S",
+      "clauses": 16,
+      "top_k": 4,
+      "input_dimension": 26,
+      "parameters": 848,
+      "max_forward_gap": 2.220446049250313e-16,
+      "max_compiled_gap": 2.220446049250313e-16,
+      "unselected_logits_receive_gradient": true
+    },
+    {
+      "architecture": "T arm",
+      "clauses": 8,
+      "top_k": 2,
+      "input_dimension": 25,
+      "parameters": 408,
+      "max_forward_gap": 2.220446049250313e-16,
+      "max_compiled_gap": 2.220446049250313e-16,
+      "unselected_logits_receive_gradient": true
+    },
+    {
+      "architecture": "T arm",
+      "clauses": 16,
+      "top_k": 4,
+      "input_dimension": 25,
+      "parameters": 816,
+      "max_forward_gap": 2.220446049250313e-16,
+      "max_compiled_gap": 3.3306690738754696e-16,
+      "unselected_logits_receive_gradient": true
+    }
+  ]
+}

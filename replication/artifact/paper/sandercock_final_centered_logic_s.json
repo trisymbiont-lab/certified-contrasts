@@ -1,0 +1,198 @@
+{
+  "schema": "sandercock-final-centered-logic-s-v1",
+  "role": "single full-cohort explanatory and certification target; use nested OOF artifact for evaluation",
+  "n": 5978,
+  "base_train_n": 5380,
+  "base_validation_n": 598,
+  "base_config": {
+    "device": "cuda",
+    "clauses": 8,
+    "predicates_per_clause": 2,
+    "epochs": 120,
+    "restarts": 3,
+    "learning_rate": 0.003,
+    "l1_weight": 0.0001,
+    "require_treatment_pathway": true
+  },
+  "correction_config": {
+    "symbolic_folds": 5,
+    "symbolic_max_features": 25,
+    "max_symbolic_terms": 6,
+    "symbolic_complexity_penalty": 1e-05,
+    "minimum_discovery_improvement": 0.02,
+    "minimum_marginal_term_improvement": 0.002
+  },
+  "base_parameters": 744,
+  "base_compiled_nodes": 76,
+  "base_validation_mse": 0.19077548849076065,
+  "correction_accepted_by_two_percent_gate": false,
+  "correction_cross_validated_relative_improvement": 0.018755038694176926,
+  "correction": {
+    "expressions": [
+      {
+        "name": "(x2+x6)",
+        "complexity": 3,
+        "operation": "sum",
+        "features": [
+          1,
+          5
+        ],
+        "scale": 1.0
+      },
+      {
+        "name": "(x25+x40)",
+        "complexity": 3,
+        "operation": "sum",
+        "features": [
+          24,
+          39
+        ],
+        "scale": 1.0
+      },
+      {
+        "name": "(x14*x30)",
+        "complexity": 3,
+        "operation": "product",
+        "features": [
+          13,
+          29
+        ],
+        "scale": 1.0
+      },
+      {
+        "name": "(x2+x31)",
+        "complexity": 3,
+        "operation": "sum",
+        "features": [
+          1,
+          30
+        ],
+        "scale": 1.0
+      },
+      {
+        "name": "(x5*x20)",
+        "complexity": 3,
+        "operation": "product",
+        "features": [
+          4,
+          19
+        ],
+        "scale": 1.0
+      }
+    ],
+    "control_intercept": -0.22711912804312948,
+    "control_coefficients": [
+      0.1840006883742854,
+      0.0015764915361803032,
+      0.06650082344109663,
+      0.09990073944951795,
+      0.2561676781863301
+    ],
+    "treatment_intercept": -0.010584465699837084,
+    "treatment_coefficients": [
+      0.024864523393201176,
+      0.08092284957797902,
+      -0.003348497654866217,
+      -0.08979800957267715,
+      -0.7310818189406024
+    ]
+  },
+  "correction_selected_terms": [
+    "(x2+x6)",
+    "(x25+x40)",
+    "(x14*x30)",
+    "(x2+x31)",
+    "(x5*x20)"
+  ],
+  "correction_raw_mean_contrast": -0.004769835608617586,
+  "correction_centered_mean_contrast": 5.942980392774341e-19,
+  "screened_feature_indices": [
+    1,
+    24,
+    23,
+    30,
+    40,
+    4,
+    17,
+    12,
+    13,
+    25,
+    18,
+    38,
+    32,
+    5,
+    33,
+    3,
+    29,
+    26,
+    19,
+    39,
+    42,
+    21,
+    27,
+    34,
+    16
+  ],
+  "screened_feature_names": [
+    "AGE",
+    "RDEF3_Y",
+    "RDEF3_N",
+    "RDEF5_Y",
+    "STYPE_LACS",
+    "RCONSC_F",
+    "RDEF1_N",
+    "RVISINF_N",
+    "RVISINF_Y",
+    "RDEF4_C",
+    "RDEF1_Y",
+    "RDEF8_N",
+    "RDEF6_N",
+    "RCONSC_U",
+    "RDEF6_Y",
+    "RCONSC_D",
+    "RDEF5_N",
+    "RDEF4_N",
+    "RDEF2_C",
+    "RDEF8_Y",
+    "STYPE_PACS",
+    "RDEF2_Y",
+    "RDEF4_Y",
+    "RDEF7_C",
+    "RDEF1_C"
+  ],
+  "screened_feature_scores": [
+    0.12637236484614894,
+    0.08228881440159834,
+    0.07973724840925016,
+    0.06209981589879605,
+    0.05800714105051172,
+    0.05527341005365061,
+    0.05103697891304406,
+    0.050316129784596535,
+    0.050316129784596535,
+    0.04596546416988933,
+    0.04593116706258295,
+    0.04498138556811141,
+    0.04316527358017634,
+    0.043016700719898555,
+    0.042561994674862054,
+    0.04245508965678767,
+    0.0423760798172756,
+    0.04190123645889384,
+    0.04092083363675723,
+    0.03939018563343473,
+    0.03620050699495268,
+    0.03526975555639675,
+    0.03423974650846469,
+    0.03314056974308595,
+    0.03291238295090581
+  ],
+  "mean_arr": 0.015233167664946505,
+  "base_mean_arr": 0.015233167447149754,
+  "benefit_sd": 0.06667376534950618,
+  "runtime_seconds": 91.28330470000219,
+  "prediction_path": "results/sandercock-final-centered-logic-s-v1/predictions.npz",
+  "prediction_sha256": "2d4522d2eb2ba0471fbdfeb4dd96a893395519391213ac8fc2448a82d792d688",
+  "oof_evaluation_artifact": "paper/sandercock_nested_oof_logic_s.json",
+  "oof_evaluation_sha256": "d21da5a071e80edc36257ce430b39c272fe9ef3d3a02c4c1ed828dbdc43429d8"
+}

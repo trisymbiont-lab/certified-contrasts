@@ -1,0 +1,14 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Floating-point diagnostics, separate from the zero real-arithmetic pruning bound. Export gaps are normalized by training-outcome SD. The pruning residual is in original outcome units.}
+\label{tab:submission_numeric_audit}
+\begin{tabular}{lcc}
+\toprule
+Model & Maximum pruning residual & Maximum export gap \\
+\midrule
+Logic-S + correction (CF3) & $2.37\times10^{-14}$ & $7.23\times10^{-7}$ \\
+Logic-T + correction (CF3) & $2.37\times10^{-14}$ & $8.39\times10^{-7}$ \\
+\bottomrule
+\end{tabular}
+\end{table}

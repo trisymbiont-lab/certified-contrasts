@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Covariates named by nonzero accepted correction terms on 1,000 IHDP cases. Precision is conditional on nonempty named sets; recall includes empty sets as zero. Brackets give 95\% bootstrap intervals.}
+\label{tab:submission_modifier_recovery}
+\begin{tabular}{lccc}
+\toprule
+Model & Nonempty & Precision & Recall \\
+\midrule
+Logic-S + correction & 892/1,000 & 0.833 [0.833, 0.857] & 0.500 [0.500, 0.500] \\
+Logic-S + correction (CF3) & 893/1,000 & 0.857 [0.857, 0.875] & 0.727 [0.700, 0.750] \\
+Logic-T + correction (CF3) & 828/1,000 & 0.857 [0.833, 0.875] & 0.667 [0.667, 0.692] \\
+\bottomrule
+\end{tabular}
+\end{table}

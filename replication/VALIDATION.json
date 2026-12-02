@@ -1,0 +1,103 @@
+{
+  "schema": "paper-replication-validation-v1",
+  "checked_at_utc": "2026-09-17T20:09:27.903144+00:00",
+  "passed": true,
+  "release_manifest_sha256": "3f2e43255c6effe4fe776171b0456c357764103cd6337764a6adf759a7daa523",
+  "release_files_verified": 31288,
+  "tests_passed": 45,
+  "full_raw_data_replay_passed": true,
+  "raw_input_checksums_verified": 1468,
+  "ihdp_prediction_errors_recomputed": 10000,
+  "numeric_tables_match_release": true,
+  "numeric_tables_checked": 22,
+  "data_free_replay_passed": true,
+  "data_free_replay_raw_paths_absent": true,
+  "scientific_checks": {
+    "passed": true,
+    "acic_prediction_metrics_recomputed": 1215,
+    "complete_acic_config_profiles": true,
+    "exact_certificate_models": 60,
+    "exact_verified_deletions": 2117,
+    "stroke_rational_rewrite_replayed": true,
+    "stroke_matched_oof_seeds": [
+      42,
+      43,
+      44
+    ],
+    "scope": "Saved evidence validation. Full data/split reconstruction is a separate --with-data replay; refitting is separate."
+  },
+  "fresh_benchmark_checks": {
+    "smoke-nw-v2": {
+      "completed_fits": 2,
+      "passed": true
+    },
+    "smoke-ihdp-v2": {
+      "completed_fits": 2,
+      "passed": true
+    },
+    "smoke-acic": {
+      "completed_fits": 3,
+      "passed": true
+    },
+    "smoke-baselines": {
+      "completed_fits": 2,
+      "passed": true
+    }
+  },
+  "fresh_ihdp_crossfit_certificates": 2,
+  "fresh_stroke_smoke": {
+    "passed": true,
+    "patients": 5978,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "matched_sr_rf": true,
+    "final_fit_and_rational_audit": true
+  },
+  "acic_replacement_policy": "All four top-48 repairs replace their historical top-24 records, irrespective of error changes.",
+  "scope": "Archived-evidence and raw-data analysis replay, plus fresh execution checks. Full benchmark refits were not repeated. Logic smoke fits use ten epochs and one restart; external baseline checks retain their recorded fitting settings. Smoke accuracy is not a paper result.",
+  "raw_data_included": false,
+  "presentation_refresh": {
+    "checked_at_utc": "2026-09-20T15:31:03.384573+00:00",
+    "prior_manifest_sha256": "c62e08b0477490af7958b436917948871372f9e6185473e32438c4be808ac1ef",
+    "changed_files": [
+      "artifact/paper/reproducibility/figure_style.py",
+      "artifact/paper/reproducibility/make_model_figures.py",
+      "artifact/paper/reproducibility/final_paper_figures.py",
+      "artifact/paper/reproducibility/worked_crossfit_contrast.py",
+      "artifact/paper/figures/fig_model_arms.pdf",
+      "artifact/paper/figures/fig_model_deployment.pdf",
+      "artifact/paper/figures/fig_model_dnf.pdf",
+      "artifact/paper/figures/fig_model_pipeline.pdf",
+      "artifact/paper/figures/fig_sandercock_case.pdf",
+      "artifact/paper/figures/fig_sandercock_oof_ranking.pdf",
+      "artifact/paper/figures/fig_worked_crossfit_contrast.pdf",
+      "README.md"
+    ],
+    "scope": "Figure typography, colors, spacing, and legends only. All scientific data, fitting code, and certificate evidence are unchanged. The earlier full replay and test results are retained; they were not repeated for this display-only update.",
+    "figure_scripts_executed": [
+      "make_model_figures",
+      "final_paper_figures",
+      "worked_crossfit_contrast"
+    ],
+    "paper_integrity_check_passed": true,
+    "main_pages": 9,
+    "total_pages": 33,
+    "visual_review": "Seven standalone figures and all eight changed manuscript pages inspected; other pages are raster-identical to the previous reviewed PDF."
+  },
+  "extracted_dag_appendix": {
+    "checked_at_utc": "2026-09-20T16:33:45.646137+00:00",
+    "exact_deletions_replayed": 52,
+    "first_fold_nodes_before": 111,
+    "first_fold_nodes_after": 20,
+    "portable_graph_matches_source": true,
+    "main_pages": 9,
+    "total_pages": 34,
+    "scope": "New data-free graph generation and certificate replay; prior model results and numerical tests unchanged.",
+    "release_manifest_verification_passed": true
+  }
+}

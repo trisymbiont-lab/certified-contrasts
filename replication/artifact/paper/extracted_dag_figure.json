@@ -1,0 +1,1873 @@
+{
+  "schema": "extracted-dag-figure-v1",
+  "variant": "ihdp_sim_005",
+  "seed": 42,
+  "displayed_fold": 1,
+  "certificate": "results/certification-rational-30-v1/s_ihdp_sim_005.json",
+  "certificate_sha256": "adf33e9de859088fd2dd08d4e7cfd81297534a082cd24e315550951751bddfa4",
+  "source_program": "results/certification-s-crossfit-30-v1/ihdp_sim_005_programs.json",
+  "source_program_sha256": "b8884918e3e0575e34ff1475b9e3710735385ef02245427ebaa5791392e9faee",
+  "generator": "paper/reproducibility/extracted_dag_figure.py",
+  "generator_sha256": "5fd4242f4eb48f53648f81cb93a34257aa53d18ddeec6a57b50cb5c4aa09292d",
+  "style": "paper/reproducibility/figure_style.py",
+  "style_sha256": "1538445e4e66f0fd76f25d5fd50004fba8bc1da6c1545b86cdbb8f5e03e05696",
+  "figure": "paper/figures/fig_extracted_dag.pdf",
+  "figure_sha256": "c0198a2a4bc66daa9b1cd217b496163eb57366e6dd1a60d62e75d372797fa44d",
+  "verified_deletions_all_folds": 52,
+  "before": {
+    "nodes": [
+      {
+        "id": 0,
+        "kind": "VAR",
+        "children": [],
+        "index": 0,
+        "feature": "birth_weight"
+      },
+      {
+        "id": 1,
+        "kind": "NEG",
+        "children": [
+          0
+        ]
+      },
+      {
+        "id": 2,
+        "kind": "DIL",
+        "children": [
+          1
+        ],
+        "coefficient": "13958635/33554432"
+      },
+      {
+        "id": 3,
+        "kind": "VAR",
+        "children": [],
+        "index": 5,
+        "feature": "mother_age"
+      },
+      {
+        "id": 4,
+        "kind": "NEG",
+        "children": [
+          3
+        ]
+      },
+      {
+        "id": 5,
+        "kind": "DIL",
+        "children": [
+          4
+        ],
+        "coefficient": "6801227/16777216"
+      },
+      {
+        "id": 6,
+        "kind": "VAR",
+        "children": [],
+        "index": 19,
+        "feature": "site_einstein"
+      },
+      {
+        "id": 7,
+        "kind": "DIL",
+        "children": [
+          6
+        ],
+        "coefficient": "15006371/134217728"
+      },
+      {
+        "id": 8,
+        "kind": "VAR",
+        "children": [],
+        "index": 9,
+        "feature": "mother_less_than_high_school"
+      },
+      {
+        "id": 9,
+        "kind": "DIL",
+        "children": [
+          8
+        ],
+        "coefficient": "16316549/67108864"
+      },
+      {
+        "id": 10,
+        "kind": "OSUM",
+        "children": [
+          2,
+          5,
+          7,
+          9
+        ]
+      },
+      {
+        "id": 11,
+        "kind": "NEG",
+        "children": [
+          10
+        ]
+      },
+      {
+        "id": 12,
+        "kind": "DIL",
+        "children": [
+          11
+        ],
+        "coefficient": "5814657/67108864"
+      },
+      {
+        "id": 13,
+        "kind": "DIL",
+        "children": [
+          1
+        ],
+        "coefficient": "16560559/16777216"
+      },
+      {
+        "id": 14,
+        "kind": "VAR",
+        "children": [],
+        "index": 12,
+        "feature": "mother_smoked_during_pregnancy"
+      },
+      {
+        "id": 15,
+        "kind": "NEG",
+        "children": [
+          14
+        ]
+      },
+      {
+        "id": 16,
+        "kind": "DIL",
+        "children": [
+          15
+        ],
+        "coefficient": "11184253/33554432"
+      },
+      {
+        "id": 17,
+        "kind": "DIL",
+        "children": [
+          4
+        ],
+        "coefficient": "13694555/33554432"
+      },
+      {
+        "id": 18,
+        "kind": "VAR",
+        "children": [],
+        "index": 10,
+        "feature": "mother_high_school_graduate"
+      },
+      {
+        "id": 19,
+        "kind": "DIL",
+        "children": [
+          18
+        ],
+        "coefficient": "10021293/33554432"
+      },
+      {
+        "id": 20,
+        "kind": "OSUM",
+        "children": [
+          13,
+          16,
+          17,
+          19
+        ]
+      },
+      {
+        "id": 21,
+        "kind": "NEG",
+        "children": [
+          20
+        ]
+      },
+      {
+        "id": 22,
+        "kind": "DIL",
+        "children": [
+          21
+        ],
+        "coefficient": "6934373/67108864"
+      },
+      {
+        "id": 23,
+        "kind": "DIL",
+        "children": [
+          1
+        ],
+        "coefficient": "2252115/8388608"
+      },
+      {
+        "id": 24,
+        "kind": "VAR",
+        "children": [],
+        "index": 21,
+        "feature": "site_miami"
+      },
+      {
+        "id": 25,
+        "kind": "NEG",
+        "children": [
+          24
+        ]
+      },
+      {
+        "id": 26,
+        "kind": "DIL",
+        "children": [
+          25
+        ],
+        "coefficient": "8546387/33554432"
+      },
+      {
+        "id": 27,
+        "kind": "VAR",
+        "children": [],
+        "index": 8,
+        "feature": "mother_married"
+      },
+      {
+        "id": 28,
+        "kind": "NEG",
+        "children": [
+          27
+        ]
+      },
+      {
+        "id": 29,
+        "kind": "DIL",
+        "children": [
+          28
+        ],
+        "coefficient": "5525405/16777216"
+      },
+      {
+        "id": 30,
+        "kind": "VAR",
+        "children": [],
+        "index": 13,
+        "feature": "firstborn"
+      },
+      {
+        "id": 31,
+        "kind": "DIL",
+        "children": [
+          30
+        ],
+        "coefficient": "1822929/8388608"
+      },
+      {
+        "id": 32,
+        "kind": "OSUM",
+        "children": [
+          23,
+          26,
+          29,
+          31
+        ]
+      },
+      {
+        "id": 33,
+        "kind": "NEG",
+        "children": [
+          32
+        ]
+      },
+      {
+        "id": 34,
+        "kind": "DIL",
+        "children": [
+          33
+        ],
+        "coefficient": "1975881/33554432"
+      },
+      {
+        "id": 35,
+        "kind": "VAR",
+        "children": [],
+        "index": 1,
+        "feature": "head_circumference"
+      },
+      {
+        "id": 36,
+        "kind": "NEG",
+        "children": [
+          35
+        ]
+      },
+      {
+        "id": 37,
+        "kind": "DIL",
+        "children": [
+          36
+        ],
+        "coefficient": "4741799/16777216"
+      },
+      {
+        "id": 38,
+        "kind": "VAR",
+        "children": [],
+        "index": 20,
+        "feature": "site_harvard"
+      },
+      {
+        "id": 39,
+        "kind": "NEG",
+        "children": [
+          38
+        ]
+      },
+      {
+        "id": 40,
+        "kind": "DIL",
+        "children": [
+          39
+        ],
+        "coefficient": "6197351/33554432"
+      },
+      {
+        "id": 41,
+        "kind": "VAR",
+        "children": [],
+        "index": 24,
+        "feature": "site_washington"
+      },
+      {
+        "id": 42,
+        "kind": "NEG",
+        "children": [
+          41
+        ]
+      },
+      {
+        "id": 43,
+        "kind": "DIL",
+        "children": [
+          42
+        ],
+        "coefficient": "16375405/67108864"
+      },
+      {
+        "id": 44,
+        "kind": "VAR",
+        "children": [],
+        "index": 3,
+        "feature": "birth_order"
+      },
+      {
+        "id": 45,
+        "kind": "NEG",
+        "children": [
+          44
+        ]
+      },
+      {
+        "id": 46,
+        "kind": "DIL",
+        "children": [
+          45
+        ],
+        "coefficient": "1769739/4194304"
+      },
+      {
+        "id": 47,
+        "kind": "OSUM",
+        "children": [
+          37,
+          40,
+          43,
+          46
+        ]
+      },
+      {
+        "id": 48,
+        "kind": "NEG",
+        "children": [
+          47
+        ]
+      },
+      {
+        "id": 49,
+        "kind": "DIL",
+        "children": [
+          48
+        ],
+        "coefficient": "12948203/134217728"
+      },
+      {
+        "id": 50,
+        "kind": "VAR",
+        "children": [],
+        "index": 11,
+        "feature": "mother_some_college"
+      },
+      {
+        "id": 51,
+        "kind": "NEG",
+        "children": [
+          50
+        ]
+      },
+      {
+        "id": 52,
+        "kind": "DIL",
+        "children": [
+          51
+        ],
+        "coefficient": "15591573/67108864"
+      },
+      {
+        "id": 53,
+        "kind": "VAR",
+        "children": [],
+        "index": 16,
+        "feature": "mother_worked_during_pregnancy"
+      },
+      {
+        "id": 54,
+        "kind": "NEG",
+        "children": [
+          53
+        ]
+      },
+      {
+        "id": 55,
+        "kind": "DIL",
+        "children": [
+          54
+        ],
+        "coefficient": "601795/1048576"
+      },
+      {
+        "id": 56,
+        "kind": "VAR",
+        "children": [],
+        "index": 18,
+        "feature": "site_arkansas"
+      },
+      {
+        "id": 57,
+        "kind": "NEG",
+        "children": [
+          56
+        ]
+      },
+      {
+        "id": 58,
+        "kind": "DIL",
+        "children": [
+          57
+        ],
+        "coefficient": "1115583/4194304"
+      },
+      {
+        "id": 59,
+        "kind": "DIL",
+        "children": [
+          42
+        ],
+        "coefficient": "4715059/67108864"
+      },
+      {
+        "id": 60,
+        "kind": "OSUM",
+        "children": [
+          52,
+          55,
+          58,
+          59
+        ]
+      },
+      {
+        "id": 61,
+        "kind": "NEG",
+        "children": [
+          60
+        ]
+      },
+      {
+        "id": 62,
+        "kind": "DIL",
+        "children": [
+          61
+        ],
+        "coefficient": "4599955/67108864"
+      },
+      {
+        "id": 63,
+        "kind": "DIL",
+        "children": [
+          54
+        ],
+        "coefficient": "8522003/33554432"
+      },
+      {
+        "id": 64,
+        "kind": "DIL",
+        "children": [
+          30
+        ],
+        "coefficient": "353253/1048576"
+      },
+      {
+        "id": 65,
+        "kind": "VAR",
+        "children": [],
+        "index": 15,
+        "feature": "mother_used_drugs_during_pregnancy"
+      },
+      {
+        "id": 66,
+        "kind": "DIL",
+        "children": [
+          65
+        ],
+        "coefficient": "13227481/33554432"
+      },
+      {
+        "id": 67,
+        "kind": "DIL",
+        "children": [
+          8
+        ],
+        "coefficient": "6541417/33554432"
+      },
+      {
+        "id": 68,
+        "kind": "OSUM",
+        "children": [
+          63,
+          64,
+          66,
+          67
+        ]
+      },
+      {
+        "id": 69,
+        "kind": "NEG",
+        "children": [
+          68
+        ]
+      },
+      {
+        "id": 70,
+        "kind": "DIL",
+        "children": [
+          69
+        ],
+        "coefficient": "5510245/67108864"
+      },
+      {
+        "id": 71,
+        "kind": "NEG",
+        "children": [
+          6
+        ]
+      },
+      {
+        "id": 72,
+        "kind": "DIL",
+        "children": [
+          71
+        ],
+        "coefficient": "9227675/33554432"
+      },
+      {
+        "id": 73,
+        "kind": "VAR",
+        "children": [],
+        "index": 22,
+        "feature": "site_pennsylvania"
+      },
+      {
+        "id": 74,
+        "kind": "NEG",
+        "children": [
+          73
+        ]
+      },
+      {
+        "id": 75,
+        "kind": "DIL",
+        "children": [
+          74
+        ],
+        "coefficient": "3531683/67108864"
+      },
+      {
+        "id": 76,
+        "kind": "VAR",
+        "children": [],
+        "index": 4,
+        "feature": "neonatal_health_index"
+      },
+      {
+        "id": 77,
+        "kind": "NEG",
+        "children": [
+          76
+        ]
+      },
+      {
+        "id": 78,
+        "kind": "DIL",
+        "children": [
+          77
+        ],
+        "coefficient": "3002781/33554432"
+      },
+      {
+        "id": 79,
+        "kind": "VAR",
+        "children": [],
+        "index": 23,
+        "feature": "site_texas"
+      },
+      {
+        "id": 80,
+        "kind": "DIL",
+        "children": [
+          79
+        ],
+        "coefficient": "5505805/67108864"
+      },
+      {
+        "id": 81,
+        "kind": "OSUM",
+        "children": [
+          72,
+          75,
+          78,
+          80
+        ]
+      },
+      {
+        "id": 82,
+        "kind": "NEG",
+        "children": [
+          81
+        ]
+      },
+      {
+        "id": 83,
+        "kind": "DIL",
+        "children": [
+          82
+        ],
+        "coefficient": "14199119/4294967296"
+      },
+      {
+        "id": 84,
+        "kind": "DIL",
+        "children": [
+          45
+        ],
+        "coefficient": "15030767/67108864"
+      },
+      {
+        "id": 85,
+        "kind": "NEG",
+        "children": [
+          8
+        ]
+      },
+      {
+        "id": 86,
+        "kind": "DIL",
+        "children": [
+          85
+        ],
+        "coefficient": "1870857/16777216"
+      },
+      {
+        "id": 87,
+        "kind": "DIL",
+        "children": [
+          30
+        ],
+        "coefficient": "9787871/16777216"
+      },
+      {
+        "id": 88,
+        "kind": "OSUM",
+        "children": [
+          84,
+          86,
+          87
+        ]
+      },
+      {
+        "id": 89,
+        "kind": "NEG",
+        "children": [
+          88
+        ]
+      },
+      {
+        "id": 90,
+        "kind": "DIL",
+        "children": [
+          89
+        ],
+        "coefficient": "870795/16777216"
+      },
+      {
+        "id": 91,
+        "kind": "CONST",
+        "children": [],
+        "coefficient": "25698183/33554432"
+      },
+      {
+        "id": 92,
+        "kind": "DIL",
+        "children": [
+          57
+        ],
+        "coefficient": "12828551/33554432"
+      },
+      {
+        "id": 93,
+        "kind": "NEG",
+        "children": [
+          92
+        ]
+      },
+      {
+        "id": 94,
+        "kind": "DIL",
+        "children": [
+          79
+        ],
+        "coefficient": "6312213/16777216"
+      },
+      {
+        "id": 95,
+        "kind": "NEG",
+        "children": [
+          94
+        ]
+      },
+      {
+        "id": 96,
+        "kind": "DIL",
+        "children": [
+          76
+        ],
+        "coefficient": "6847383/33554432"
+      },
+      {
+        "id": 97,
+        "kind": "NEG",
+        "children": [
+          96
+        ]
+      },
+      {
+        "id": 98,
+        "kind": "OPROD",
+        "children": [
+          91,
+          93,
+          95,
+          97
+        ]
+      },
+      {
+        "id": 99,
+        "kind": "DIL",
+        "children": [
+          98
+        ],
+        "coefficient": "5696649/67108864"
+      },
+      {
+        "id": 100,
+        "kind": "OSUM",
+        "children": [
+          12,
+          22,
+          34,
+          49,
+          62,
+          70,
+          83,
+          90,
+          99
+        ]
+      },
+      {
+        "id": 101,
+        "kind": "OSUM",
+        "children": [
+          92,
+          94,
+          96
+        ]
+      },
+      {
+        "id": 102,
+        "kind": "NEG",
+        "children": [
+          101
+        ]
+      },
+      {
+        "id": 103,
+        "kind": "DIL",
+        "children": [
+          102
+        ],
+        "coefficient": "5696649/67108864"
+      },
+      {
+        "id": 104,
+        "kind": "CONST",
+        "children": [],
+        "coefficient": "255013683/268435456"
+      },
+      {
+        "id": 105,
+        "kind": "NEG",
+        "children": [
+          84
+        ]
+      },
+      {
+        "id": 106,
+        "kind": "NEG",
+        "children": [
+          86
+        ]
+      },
+      {
+        "id": 107,
+        "kind": "NEG",
+        "children": [
+          87
+        ]
+      },
+      {
+        "id": 108,
+        "kind": "OPROD",
+        "children": [
+          104,
+          105,
+          106,
+          107
+        ]
+      },
+      {
+        "id": 109,
+        "kind": "DIL",
+        "children": [
+          108
+        ],
+        "coefficient": "870795/16777216"
+      },
+      {
+        "id": 110,
+        "kind": "OSUM",
+        "children": [
+          12,
+          22,
+          34,
+          49,
+          62,
+          70,
+          103,
+          83,
+          109
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "source": 0,
+        "target": 1,
+        "multiplicity": 1
+      },
+      {
+        "source": 1,
+        "target": 2,
+        "multiplicity": 1
+      },
+      {
+        "source": 3,
+        "target": 4,
+        "multiplicity": 1
+      },
+      {
+        "source": 4,
+        "target": 5,
+        "multiplicity": 1
+      },
+      {
+        "source": 6,
+        "target": 7,
+        "multiplicity": 1
+      },
+      {
+        "source": 8,
+        "target": 9,
+        "multiplicity": 1
+      },
+      {
+        "source": 2,
+        "target": 10,
+        "multiplicity": 1
+      },
+      {
+        "source": 5,
+        "target": 10,
+        "multiplicity": 1
+      },
+      {
+        "source": 7,
+        "target": 10,
+        "multiplicity": 1
+      },
+      {
+        "source": 9,
+        "target": 10,
+        "multiplicity": 1
+      },
+      {
+        "source": 10,
+        "target": 11,
+        "multiplicity": 1
+      },
+      {
+        "source": 11,
+        "target": 12,
+        "multiplicity": 1
+      },
+      {
+        "source": 1,
+        "target": 13,
+        "multiplicity": 1
+      },
+      {
+        "source": 14,
+        "target": 15,
+        "multiplicity": 1
+      },
+      {
+        "source": 15,
+        "target": 16,
+        "multiplicity": 1
+      },
+      {
+        "source": 4,
+        "target": 17,
+        "multiplicity": 1
+      },
+      {
+        "source": 18,
+        "target": 19,
+        "multiplicity": 1
+      },
+      {
+        "source": 13,
+        "target": 20,
+        "multiplicity": 1
+      },
+      {
+        "source": 16,
+        "target": 20,
+        "multiplicity": 1
+      },
+      {
+        "source": 17,
+        "target": 20,
+        "multiplicity": 1
+      },
+      {
+        "source": 19,
+        "target": 20,
+        "multiplicity": 1
+      },
+      {
+        "source": 20,
+        "target": 21,
+        "multiplicity": 1
+      },
+      {
+        "source": 21,
+        "target": 22,
+        "multiplicity": 1
+      },
+      {
+        "source": 1,
+        "target": 23,
+        "multiplicity": 1
+      },
+      {
+        "source": 24,
+        "target": 25,
+        "multiplicity": 1
+      },
+      {
+        "source": 25,
+        "target": 26,
+        "multiplicity": 1
+      },
+      {
+        "source": 27,
+        "target": 28,
+        "multiplicity": 1
+      },
+      {
+        "source": 28,
+        "target": 29,
+        "multiplicity": 1
+      },
+      {
+        "source": 30,
+        "target": 31,
+        "multiplicity": 1
+      },
+      {
+        "source": 23,
+        "target": 32,
+        "multiplicity": 1
+      },
+      {
+        "source": 26,
+        "target": 32,
+        "multiplicity": 1
+      },
+      {
+        "source": 29,
+        "target": 32,
+        "multiplicity": 1
+      },
+      {
+        "source": 31,
+        "target": 32,
+        "multiplicity": 1
+      },
+      {
+        "source": 32,
+        "target": 33,
+        "multiplicity": 1
+      },
+      {
+        "source": 33,
+        "target": 34,
+        "multiplicity": 1
+      },
+      {
+        "source": 35,
+        "target": 36,
+        "multiplicity": 1
+      },
+      {
+        "source": 36,
+        "target": 37,
+        "multiplicity": 1
+      },
+      {
+        "source": 38,
+        "target": 39,
+        "multiplicity": 1
+      },
+      {
+        "source": 39,
+        "target": 40,
+        "multiplicity": 1
+      },
+      {
+        "source": 41,
+        "target": 42,
+        "multiplicity": 1
+      },
+      {
+        "source": 42,
+        "target": 43,
+        "multiplicity": 1
+      },
+      {
+        "source": 44,
+        "target": 45,
+        "multiplicity": 1
+      },
+      {
+        "source": 45,
+        "target": 46,
+        "multiplicity": 1
+      },
+      {
+        "source": 37,
+        "target": 47,
+        "multiplicity": 1
+      },
+      {
+        "source": 40,
+        "target": 47,
+        "multiplicity": 1
+      },
+      {
+        "source": 43,
+        "target": 47,
+        "multiplicity": 1
+      },
+      {
+        "source": 46,
+        "target": 47,
+        "multiplicity": 1
+      },
+      {
+        "source": 47,
+        "target": 48,
+        "multiplicity": 1
+      },
+      {
+        "source": 48,
+        "target": 49,
+        "multiplicity": 1
+      },
+      {
+        "source": 50,
+        "target": 51,
+        "multiplicity": 1
+      },
+      {
+        "source": 51,
+        "target": 52,
+        "multiplicity": 1
+      },
+      {
+        "source": 53,
+        "target": 54,
+        "multiplicity": 1
+      },
+      {
+        "source": 54,
+        "target": 55,
+        "multiplicity": 1
+      },
+      {
+        "source": 56,
+        "target": 57,
+        "multiplicity": 1
+      },
+      {
+        "source": 57,
+        "target": 58,
+        "multiplicity": 1
+      },
+      {
+        "source": 42,
+        "target": 59,
+        "multiplicity": 1
+      },
+      {
+        "source": 52,
+        "target": 60,
+        "multiplicity": 1
+      },
+      {
+        "source": 55,
+        "target": 60,
+        "multiplicity": 1
+      },
+      {
+        "source": 58,
+        "target": 60,
+        "multiplicity": 1
+      },
+      {
+        "source": 59,
+        "target": 60,
+        "multiplicity": 1
+      },
+      {
+        "source": 60,
+        "target": 61,
+        "multiplicity": 1
+      },
+      {
+        "source": 61,
+        "target": 62,
+        "multiplicity": 1
+      },
+      {
+        "source": 54,
+        "target": 63,
+        "multiplicity": 1
+      },
+      {
+        "source": 30,
+        "target": 64,
+        "multiplicity": 1
+      },
+      {
+        "source": 65,
+        "target": 66,
+        "multiplicity": 1
+      },
+      {
+        "source": 8,
+        "target": 67,
+        "multiplicity": 1
+      },
+      {
+        "source": 63,
+        "target": 68,
+        "multiplicity": 1
+      },
+      {
+        "source": 64,
+        "target": 68,
+        "multiplicity": 1
+      },
+      {
+        "source": 66,
+        "target": 68,
+        "multiplicity": 1
+      },
+      {
+        "source": 67,
+        "target": 68,
+        "multiplicity": 1
+      },
+      {
+        "source": 68,
+        "target": 69,
+        "multiplicity": 1
+      },
+      {
+        "source": 69,
+        "target": 70,
+        "multiplicity": 1
+      },
+      {
+        "source": 6,
+        "target": 71,
+        "multiplicity": 1
+      },
+      {
+        "source": 71,
+        "target": 72,
+        "multiplicity": 1
+      },
+      {
+        "source": 73,
+        "target": 74,
+        "multiplicity": 1
+      },
+      {
+        "source": 74,
+        "target": 75,
+        "multiplicity": 1
+      },
+      {
+        "source": 76,
+        "target": 77,
+        "multiplicity": 1
+      },
+      {
+        "source": 77,
+        "target": 78,
+        "multiplicity": 1
+      },
+      {
+        "source": 79,
+        "target": 80,
+        "multiplicity": 1
+      },
+      {
+        "source": 72,
+        "target": 81,
+        "multiplicity": 1
+      },
+      {
+        "source": 75,
+        "target": 81,
+        "multiplicity": 1
+      },
+      {
+        "source": 78,
+        "target": 81,
+        "multiplicity": 1
+      },
+      {
+        "source": 80,
+        "target": 81,
+        "multiplicity": 1
+      },
+      {
+        "source": 81,
+        "target": 82,
+        "multiplicity": 1
+      },
+      {
+        "source": 82,
+        "target": 83,
+        "multiplicity": 1
+      },
+      {
+        "source": 45,
+        "target": 84,
+        "multiplicity": 1
+      },
+      {
+        "source": 8,
+        "target": 85,
+        "multiplicity": 1
+      },
+      {
+        "source": 85,
+        "target": 86,
+        "multiplicity": 1
+      },
+      {
+        "source": 30,
+        "target": 87,
+        "multiplicity": 1
+      },
+      {
+        "source": 84,
+        "target": 88,
+        "multiplicity": 1
+      },
+      {
+        "source": 86,
+        "target": 88,
+        "multiplicity": 1
+      },
+      {
+        "source": 87,
+        "target": 88,
+        "multiplicity": 1
+      },
+      {
+        "source": 88,
+        "target": 89,
+        "multiplicity": 1
+      },
+      {
+        "source": 89,
+        "target": 90,
+        "multiplicity": 1
+      },
+      {
+        "source": 57,
+        "target": 92,
+        "multiplicity": 1
+      },
+      {
+        "source": 92,
+        "target": 93,
+        "multiplicity": 1
+      },
+      {
+        "source": 79,
+        "target": 94,
+        "multiplicity": 1
+      },
+      {
+        "source": 94,
+        "target": 95,
+        "multiplicity": 1
+      },
+      {
+        "source": 76,
+        "target": 96,
+        "multiplicity": 1
+      },
+      {
+        "source": 96,
+        "target": 97,
+        "multiplicity": 1
+      },
+      {
+        "source": 91,
+        "target": 98,
+        "multiplicity": 1
+      },
+      {
+        "source": 93,
+        "target": 98,
+        "multiplicity": 1
+      },
+      {
+        "source": 95,
+        "target": 98,
+        "multiplicity": 1
+      },
+      {
+        "source": 97,
+        "target": 98,
+        "multiplicity": 1
+      },
+      {
+        "source": 98,
+        "target": 99,
+        "multiplicity": 1
+      },
+      {
+        "source": 12,
+        "target": 100,
+        "multiplicity": 1
+      },
+      {
+        "source": 22,
+        "target": 100,
+        "multiplicity": 1
+      },
+      {
+        "source": 34,
+        "target": 100,
+        "multiplicity": 1
+      },
+      {
+        "source": 49,
+        "target": 100,
+        "multiplicity": 1
+      },
+      {
+        "source": 62,
+        "target": 100,
+        "multiplicity": 1
+      },
+      {
+        "source": 70,
+        "target": 100,
+        "multiplicity": 1
+      },
+      {
+        "source": 83,
+        "target": 100,
+        "multiplicity": 1
+      },
+      {
+        "source": 90,
+        "target": 100,
+        "multiplicity": 1
+      },
+      {
+        "source": 99,
+        "target": 100,
+        "multiplicity": 1
+      },
+      {
+        "source": 92,
+        "target": 101,
+        "multiplicity": 1
+      },
+      {
+        "source": 94,
+        "target": 101,
+        "multiplicity": 1
+      },
+      {
+        "source": 96,
+        "target": 101,
+        "multiplicity": 1
+      },
+      {
+        "source": 101,
+        "target": 102,
+        "multiplicity": 1
+      },
+      {
+        "source": 102,
+        "target": 103,
+        "multiplicity": 1
+      },
+      {
+        "source": 84,
+        "target": 105,
+        "multiplicity": 1
+      },
+      {
+        "source": 86,
+        "target": 106,
+        "multiplicity": 1
+      },
+      {
+        "source": 87,
+        "target": 107,
+        "multiplicity": 1
+      },
+      {
+        "source": 104,
+        "target": 108,
+        "multiplicity": 1
+      },
+      {
+        "source": 105,
+        "target": 108,
+        "multiplicity": 1
+      },
+      {
+        "source": 106,
+        "target": 108,
+        "multiplicity": 1
+      },
+      {
+        "source": 107,
+        "target": 108,
+        "multiplicity": 1
+      },
+      {
+        "source": 108,
+        "target": 109,
+        "multiplicity": 1
+      },
+      {
+        "source": 12,
+        "target": 110,
+        "multiplicity": 1
+      },
+      {
+        "source": 22,
+        "target": 110,
+        "multiplicity": 1
+      },
+      {
+        "source": 34,
+        "target": 110,
+        "multiplicity": 1
+      },
+      {
+        "source": 49,
+        "target": 110,
+        "multiplicity": 1
+      },
+      {
+        "source": 62,
+        "target": 110,
+        "multiplicity": 1
+      },
+      {
+        "source": 70,
+        "target": 110,
+        "multiplicity": 1
+      },
+      {
+        "source": 103,
+        "target": 110,
+        "multiplicity": 1
+      },
+      {
+        "source": 83,
+        "target": 110,
+        "multiplicity": 1
+      },
+      {
+        "source": 109,
+        "target": 110,
+        "multiplicity": 1
+      }
+    ],
+    "roots": [
+      100,
+      110
+    ]
+  },
+  "after": {
+    "nodes": [
+      {
+        "id": 0,
+        "kind": "CONST",
+        "children": [],
+        "coefficient": "237122639/4294967296"
+      },
+      {
+        "id": 1,
+        "kind": "CONST",
+        "children": [],
+        "coefficient": "25698183/33554432"
+      },
+      {
+        "id": 2,
+        "kind": "VAR",
+        "children": [],
+        "index": 18,
+        "feature": "site_arkansas"
+      },
+      {
+        "id": 3,
+        "kind": "NEG",
+        "children": [
+          2
+        ]
+      },
+      {
+        "id": 4,
+        "kind": "DIL",
+        "children": [
+          3
+        ],
+        "coefficient": "12828551/33554432"
+      },
+      {
+        "id": 5,
+        "kind": "NEG",
+        "children": [
+          4
+        ]
+      },
+      {
+        "id": 6,
+        "kind": "VAR",
+        "children": [],
+        "index": 23,
+        "feature": "site_texas"
+      },
+      {
+        "id": 7,
+        "kind": "DIL",
+        "children": [
+          6
+        ],
+        "coefficient": "6312213/16777216"
+      },
+      {
+        "id": 8,
+        "kind": "NEG",
+        "children": [
+          7
+        ]
+      },
+      {
+        "id": 9,
+        "kind": "VAR",
+        "children": [],
+        "index": 4,
+        "feature": "neonatal_health_index"
+      },
+      {
+        "id": 10,
+        "kind": "DIL",
+        "children": [
+          9
+        ],
+        "coefficient": "6847383/33554432"
+      },
+      {
+        "id": 11,
+        "kind": "NEG",
+        "children": [
+          10
+        ]
+      },
+      {
+        "id": 12,
+        "kind": "OPROD",
+        "children": [
+          1,
+          5,
+          8,
+          11
+        ]
+      },
+      {
+        "id": 13,
+        "kind": "DIL",
+        "children": [
+          12
+        ],
+        "coefficient": "5696649/67108864"
+      },
+      {
+        "id": 14,
+        "kind": "OSUM",
+        "children": [
+          0,
+          13
+        ]
+      },
+      {
+        "id": 15,
+        "kind": "CONST",
+        "children": [],
+        "coefficient": "236953495492529/4503599627370496"
+      },
+      {
+        "id": 16,
+        "kind": "OSUM",
+        "children": [
+          4,
+          7,
+          10
+        ]
+      },
+      {
+        "id": 17,
+        "kind": "NEG",
+        "children": [
+          16
+        ]
+      },
+      {
+        "id": 18,
+        "kind": "DIL",
+        "children": [
+          17
+        ],
+        "coefficient": "5696649/67108864"
+      },
+      {
+        "id": 19,
+        "kind": "OSUM",
+        "children": [
+          15,
+          18
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "source": 2,
+        "target": 3,
+        "multiplicity": 1
+      },
+      {
+        "source": 3,
+        "target": 4,
+        "multiplicity": 1
+      },
+      {
+        "source": 4,
+        "target": 5,
+        "multiplicity": 1
+      },
+      {
+        "source": 6,
+        "target": 7,
+        "multiplicity": 1
+      },
+      {
+        "source": 7,
+        "target": 8,
+        "multiplicity": 1
+      },
+      {
+        "source": 9,
+        "target": 10,
+        "multiplicity": 1
+      },
+      {
+        "source": 10,
+        "target": 11,
+        "multiplicity": 1
+      },
+      {
+        "source": 1,
+        "target": 12,
+        "multiplicity": 1
+      },
+      {
+        "source": 5,
+        "target": 12,
+        "multiplicity": 1
+      },
+      {
+        "source": 8,
+        "target": 12,
+        "multiplicity": 1
+      },
+      {
+        "source": 11,
+        "target": 12,
+        "multiplicity": 1
+      },
+      {
+        "source": 12,
+        "target": 13,
+        "multiplicity": 1
+      },
+      {
+        "source": 0,
+        "target": 14,
+        "multiplicity": 1
+      },
+      {
+        "source": 13,
+        "target": 14,
+        "multiplicity": 1
+      },
+      {
+        "source": 4,
+        "target": 16,
+        "multiplicity": 1
+      },
+      {
+        "source": 7,
+        "target": 16,
+        "multiplicity": 1
+      },
+      {
+        "source": 10,
+        "target": 16,
+        "multiplicity": 1
+      },
+      {
+        "source": 16,
+        "target": 17,
+        "multiplicity": 1
+      },
+      {
+        "source": 17,
+        "target": 18,
+        "multiplicity": 1
+      },
+      {
+        "source": 15,
+        "target": 19,
+        "multiplicity": 1
+      },
+      {
+        "source": 18,
+        "target": 19,
+        "multiplicity": 1
+      }
+    ],
+    "roots": [
+      14,
+      19
+    ]
+  },
+  "highlighted_deletion": {
+    "branch": {
+      "schema": "rational-contrast-dag-v1",
+      "root": "q1",
+      "nodes": [
+        {
+          "id": "q0",
+          "kind": "VAR",
+          "children": [],
+          "index": 13
+        },
+        {
+          "id": "q1",
+          "kind": "DIL",
+          "children": [
+            "q0"
+          ],
+          "scalar": "9787871/16777216"
+        }
+      ]
+    },
+    "control_sensitivity": "-870795/16777216",
+    "treated_sensitivity": "-870795/16777216",
+    "raw_error": "0"
+  },
+  "highlighted_source_node": 87,
+  "domain": {
+    "lower": "0",
+    "upper": "1",
+    "width": 26
+  },
+  "exact_contrast_error_bound": "0",
+  "display_rounding": "Six decimal places; exact rational coefficients are retained in the node tables and source certificate.",
+  "count_scope": "Distinct base nodes within the union of the two arms of fold 1. Scale, subtraction, ensemble averaging, and correction are outside these counts.",
+  "generation": "Every node and edge comes from the normalized archived source or the verified retained DAG. No subgraphs are collapsed."
+}

@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Outcome-preserving control and contrast-preserving pruning on the same 30 fitted ensembles. Both rules use exact interval tests, identical candidate ordering, and the same DAG-size criterion. Medians and 95\% bootstrap intervals.}
+\label{tab:submission_pruning_ablation}
+\begin{tabular}{llcc}
+\toprule
+Model & Rule & Nodes retained & Removed (\%) \\
+\midrule
+Logic-S + correction (CF3) & Preserve outcomes & 347.0 [309.5, 378.5] & 0.0 [0.0, 0.0] \\
+Logic-S + correction (CF3) & Preserve contrast & 92.0 [44.0, 174.5] & 74.2 [51.4, 83.8] \\
+Logic-T + correction (CF3) & Preserve outcomes & 602.0 [580.5, 626.5] & 0.0 [0.0, 0.0] \\
+Logic-T + correction (CF3) & Preserve contrast & 602.0 [580.5, 626.5] & 0.0 [0.0, 0.0] \\
+\bottomrule
+\end{tabular}
+\end{table}

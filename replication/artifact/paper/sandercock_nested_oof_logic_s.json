@@ -1,0 +1,829 @@
+{
+  "schema": "sandercock-nested-oof-logic-s-v1",
+  "cohort": "postpilot_ct_aspirin_only",
+  "n": 5978,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "base_config": {
+    "device": "cuda",
+    "clauses": 8,
+    "predicates_per_clause": 2,
+    "epochs": 120,
+    "restarts": 3,
+    "learning_rate": 0.003,
+    "l1_weight": 0.0001,
+    "require_treatment_pathway": true
+  },
+  "correction_config": {
+    "symbolic_folds": 5,
+    "symbolic_max_features": 25,
+    "max_symbolic_terms": 6,
+    "symbolic_complexity_penalty": 1e-05,
+    "minimum_discovery_improvement": 0.02,
+    "minimum_marginal_term_improvement": 0.002
+  },
+  "honesty_contract": "outer-held-out outcomes are excluded from the outer base, all inner base fits used to create correction residuals, and the correction",
+  "randomized_full_cohort_arr": 0.01681904267274381,
+  "inner_base_records": [
+    {
+      "outer_fold": 0,
+      "inner_fold": 0,
+      "train_n": 2709,
+      "validation_n": 479,
+      "test_n": 1594,
+      "validation_mse": 0.19802344765446034,
+      "compiled_nodes": 71,
+      "runtime_seconds": 36.27138649999688,
+      "prediction_path": "results/sandercock-nested-oof-logic-s-v1/inner_base/outer_0/inner_0.npz",
+      "prediction_sha256": "0411a3c4fff73dac950e43d94a8e3e912a6792e2690436e0cebd51c57b7718e6"
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": 1,
+      "train_n": 2709,
+      "validation_n": 479,
+      "test_n": 1594,
+      "validation_mse": 0.18933681311754577,
+      "compiled_nodes": 74,
+      "runtime_seconds": 33.839222299997346,
+      "prediction_path": "results/sandercock-nested-oof-logic-s-v1/inner_base/outer_0/inner_1.npz",
+      "prediction_sha256": "8f0c50db298bcaf6c67cc78286a7399e7d725d48f6c78d25cfe25bee44c59c79"
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": 2,
+      "train_n": 2709,
+      "validation_n": 479,
+      "test_n": 1594,
+      "validation_mse": 0.19288082289975741,
+      "compiled_nodes": 77,
+      "runtime_seconds": 30.671042300004046,
+      "prediction_path": "results/sandercock-nested-oof-logic-s-v1/inner_base/outer_0/inner_2.npz",
+      "prediction_sha256": "06ccc8e96171bf681310c38615bdfa85a5fa761879392cc6ced93dde9340064e"
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": 0,
+      "train_n": 2709,
+      "validation_n": 479,
+      "test_n": 1594,
+      "validation_mse": 0.19741472243687708,
+      "compiled_nodes": 74,
+      "runtime_seconds": 27.990250400005607,
+      "prediction_path": "results/sandercock-nested-oof-logic-s-v1/inner_base/outer_1/inner_0.npz",
+      "prediction_sha256": "bae602b9357fd0af7901b47d7335dc062aac16f49f0a615aba35f95cfc761f04"
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": 1,
+      "train_n": 2709,
+      "validation_n": 479,
+      "test_n": 1594,
+      "validation_mse": 0.18700447071165502,
+      "compiled_nodes": 73,
+      "runtime_seconds": 27.592221200000495,
+      "prediction_path": "results/sandercock-nested-oof-logic-s-v1/inner_base/outer_1/inner_1.npz",
+      "prediction_sha256": "0b4720f9dc77a9780179b627c28cdc27c228a731d684ce595d3c37e0c7044a59"
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": 2,
+      "train_n": 2709,
+      "validation_n": 479,
+      "test_n": 1594,
+      "validation_mse": 0.18875576895054463,
+      "compiled_nodes": 72,
+      "runtime_seconds": 28.85448940000788,
+      "prediction_path": "results/sandercock-nested-oof-logic-s-v1/inner_base/outer_1/inner_2.npz",
+      "prediction_sha256": "0b3dc1cb506143449caf01f8dd0eb2280f8af37396b525fc001a9446d07839db"
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": 0,
+      "train_n": 2709,
+      "validation_n": 479,
+      "test_n": 1594,
+      "validation_mse": 0.18860597661445586,
+      "compiled_nodes": 78,
+      "runtime_seconds": 33.85294900000736,
+      "prediction_path": "results/sandercock-nested-oof-logic-s-v1/inner_base/outer_2/inner_0.npz",
+      "prediction_sha256": "964077eaa4dbfb40c5c95b619b5099a68c0c41dde33251acadf7e23d10786db1"
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": 1,
+      "train_n": 2709,
+      "validation_n": 479,
+      "test_n": 1594,
+      "validation_mse": 0.1913585958774676,
+      "compiled_nodes": 76,
+      "runtime_seconds": 27.700904800003627,
+      "prediction_path": "results/sandercock-nested-oof-logic-s-v1/inner_base/outer_2/inner_1.npz",
+      "prediction_sha256": "3aa24f2922867aa0dfb567a50ddc34de1a33cafc2b75d3a36462aedebe2e76bc"
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": 2,
+      "train_n": 2709,
+      "validation_n": 479,
+      "test_n": 1594,
+      "validation_mse": 0.17841994765321859,
+      "compiled_nodes": 72,
+      "runtime_seconds": 34.46567919998779,
+      "prediction_path": "results/sandercock-nested-oof-logic-s-v1/inner_base/outer_2/inner_2.npz",
+      "prediction_sha256": "91853aa9d0b2763b6ae75d2c214a8a9614389d41919f257d4da17c1061d1cbf2"
+    },
+    {
+      "outer_fold": 3,
+      "inner_fold": 0,
+      "train_n": 2709,
+      "validation_n": 479,
+      "test_n": 1595,
+      "validation_mse": 0.18526588903303645,
+      "compiled_nodes": 75,
+      "runtime_seconds": 29.08706279999751,
+      "prediction_path": "results/sandercock-nested-oof-logic-s-v1/inner_base/outer_3/inner_0.npz",
+      "prediction_sha256": "ef13a9e44454ddbdb5e2c84d23df526abe1590a40f77078cf82155d5dcf34042"
+    },
+    {
+      "outer_fold": 3,
+      "inner_fold": 1,
+      "train_n": 2710,
+      "validation_n": 479,
+      "test_n": 1594,
+      "validation_mse": 0.1783490142132235,
+      "compiled_nodes": 74,
+      "runtime_seconds": 26.85521309998876,
+      "prediction_path": "results/sandercock-nested-oof-logic-s-v1/inner_base/outer_3/inner_1.npz",
+      "prediction_sha256": "3d048326c7ccfe16169d258dc2b74e988867cabd9fb509f80c27de64606d7c04"
+    },
+    {
+      "outer_fold": 3,
+      "inner_fold": 2,
+      "train_n": 2710,
+      "validation_n": 479,
+      "test_n": 1594,
+      "validation_mse": 0.1924842994956596,
+      "compiled_nodes": 75,
+      "runtime_seconds": 33.01063940000313,
+      "prediction_path": "results/sandercock-nested-oof-logic-s-v1/inner_base/outer_3/inner_2.npz",
+      "prediction_sha256": "4a0f7f9ba44a45d11d862794a647f1302a781d9c6142379d79a1cbfef12f1f26"
+    },
+    {
+      "outer_fold": 4,
+      "inner_fold": 0,
+      "train_n": 2709,
+      "validation_n": 479,
+      "test_n": 1595,
+      "validation_mse": 0.18825482047430292,
+      "compiled_nodes": 73,
+      "runtime_seconds": 29.47432779999508,
+      "prediction_path": "results/sandercock-nested-oof-logic-s-v1/inner_base/outer_4/inner_0.npz",
+      "prediction_sha256": "90fc3c753c28c66c1bbb097650080bf4bf2a1426329ba9ee7b7fb76d0a1966b3"
+    },
+    {
+      "outer_fold": 4,
+      "inner_fold": 1,
+      "train_n": 2710,
+      "validation_n": 479,
+      "test_n": 1594,
+      "validation_mse": 0.18096743101965104,
+      "compiled_nodes": 71,
+      "runtime_seconds": 26.050328600002103,
+      "prediction_path": "results/sandercock-nested-oof-logic-s-v1/inner_base/outer_4/inner_1.npz",
+      "prediction_sha256": "38478371bd2f25b1aff4c90089a0c950e1a5d066b284706c86754f5a1c66b5e4"
+    },
+    {
+      "outer_fold": 4,
+      "inner_fold": 2,
+      "train_n": 2710,
+      "validation_n": 479,
+      "test_n": 1594,
+      "validation_mse": 0.18013176732872554,
+      "compiled_nodes": 75,
+      "runtime_seconds": 27.529104699991876,
+      "prediction_path": "results/sandercock-nested-oof-logic-s-v1/inner_base/outer_4/inner_2.npz",
+      "prediction_sha256": "93b7d89a888843e405b85b400be3f379cd2dafd0e2623ad61980c1b493cbc61b"
+    }
+  ],
+  "correction_folds": [
+    {
+      "outer_fold": 0,
+      "outer_train_n": 4782,
+      "outer_test_n": 1196,
+      "inner_folds": 3,
+      "accepted_by_cross_validated_learnability_gate": false,
+      "relative_improvement": 0.017784831971340002,
+      "selected_terms": [
+        "x2",
+        "(x5-x25)",
+        "(x5*x20)"
+      ],
+      "raw_mean_contrast_shift": -0.002656723781797959,
+      "screened_feature_indices": [
+        1,
+        23,
+        4,
+        24,
+        3,
+        10,
+        11,
+        31,
+        5,
+        40,
+        41,
+        26,
+        38,
+        27,
+        42,
+        32,
+        39,
+        17,
+        25,
+        28,
+        6,
+        7,
+        30,
+        18,
+        19
+      ],
+      "screened_feature_scores": [
+        0.12705439842464536,
+        0.08049990605977024,
+        0.07703170775272532,
+        0.07654430010358107,
+        0.06359255354063936,
+        0.056088687323502404,
+        0.056088687323502404,
+        0.04775491189499216,
+        0.047481701863838405,
+        0.04522408818774156,
+        0.04149340480665832,
+        0.040510697554277296,
+        0.03911591542223298,
+        0.03877854470804766,
+        0.03503586895640477,
+        0.0342181361971477,
+        0.0340011927206147,
+        0.033156243198155806,
+        0.03296278733544917,
+        0.03135052802597332,
+        0.030995831923389942,
+        0.030995831923389942,
+        0.030712480232341032,
+        0.028471243639545382,
+        0.027454521786498327
+      ]
+    },
+    {
+      "outer_fold": 1,
+      "outer_train_n": 4782,
+      "outer_test_n": 1196,
+      "inner_folds": 3,
+      "accepted_by_cross_validated_learnability_gate": false,
+      "relative_improvement": 0.018807598230096412,
+      "selected_terms": [
+        "(x2)^3",
+        "(x25+x6)",
+        "(x31+x43)"
+      ],
+      "raw_mean_contrast_shift": -0.0035762760335291315,
+      "screened_feature_indices": [
+        1,
+        24,
+        23,
+        30,
+        21,
+        20,
+        40,
+        29,
+        42,
+        4,
+        5,
+        25,
+        19,
+        3,
+        14,
+        15,
+        26,
+        33,
+        12,
+        13,
+        27,
+        32,
+        17,
+        43,
+        18
+      ],
+      "screened_feature_scores": [
+        0.1070456220749885,
+        0.1025760712019835,
+        0.10022810552211601,
+        0.07275598217953975,
+        0.06196756292444334,
+        0.05919391468899202,
+        0.05313079125357889,
+        0.051228489719692634,
+        0.04803648552472079,
+        0.04516758233472042,
+        0.0449140661559432,
+        0.04194203266828663,
+        0.04018748920612301,
+        0.03547201788668524,
+        0.03523328705331945,
+        0.03523328705331945,
+        0.03353414578000147,
+        0.032678253661081985,
+        0.03183110921359716,
+        0.03183110921359716,
+        0.031026728321209084,
+        0.030543201210136126,
+        0.028245619040387422,
+        0.026062377859396146,
+        0.022726234299230964
+      ]
+    },
+    {
+      "outer_fold": 2,
+      "outer_train_n": 4782,
+      "outer_test_n": 1196,
+      "inner_folds": 3,
+      "accepted_by_cross_validated_learnability_gate": false,
+      "relative_improvement": 0.014681552410673575,
+      "selected_terms": [
+        "(x2)^2",
+        "(x13-x43)"
+      ],
+      "raw_mean_contrast_shift": -0.002117682795464135,
+      "screened_feature_indices": [
+        1,
+        12,
+        13,
+        7,
+        6,
+        40,
+        30,
+        28,
+        42,
+        31,
+        10,
+        11,
+        5,
+        38,
+        25,
+        32,
+        29,
+        16,
+        33,
+        17,
+        34,
+        39,
+        35,
+        8,
+        9
+      ],
+      "screened_feature_scores": [
+        0.11304404080090834,
+        0.06794170039563106,
+        0.06794170039563106,
+        0.06779928315158304,
+        0.06779928315158303,
+        0.05722701611518154,
+        0.049848861050624804,
+        0.0489076474167612,
+        0.04821698969006219,
+        0.04614326234209291,
+        0.04431670711159751,
+        0.04431670711159751,
+        0.04177548025707998,
+        0.04167960641092901,
+        0.04118575434533377,
+        0.039346585231710154,
+        0.03924586541747132,
+        0.035885985175662105,
+        0.03113568316286915,
+        0.029878779544212586,
+        0.029489440132935012,
+        0.02923817734262041,
+        0.02909285927263621,
+        0.028868651391596122,
+        0.028868651391596122
+      ]
+    },
+    {
+      "outer_fold": 3,
+      "outer_train_n": 4783,
+      "outer_test_n": 1195,
+      "inner_folds": 3,
+      "accepted_by_cross_validated_learnability_gate": true,
+      "relative_improvement": 0.036785443908717866,
+      "selected_terms": [
+        "(x2)^3",
+        "(x18-x6)",
+        "(x24+x31)"
+      ],
+      "raw_mean_contrast_shift": -0.004205934990076676,
+      "screened_feature_indices": [
+        1,
+        17,
+        18,
+        29,
+        23,
+        30,
+        24,
+        21,
+        28,
+        4,
+        6,
+        7,
+        20,
+        5,
+        11,
+        10,
+        40,
+        25,
+        32,
+        33,
+        3,
+        38,
+        43,
+        31,
+        34
+      ],
+      "screened_feature_scores": [
+        0.1725767112709928,
+        0.1016927165351932,
+        0.09560349020065001,
+        0.09066407261904445,
+        0.0830721342260524,
+        0.08078309521692066,
+        0.07280724668514361,
+        0.07234588667883635,
+        0.07053756267201232,
+        0.069819705719992,
+        0.06904674248889986,
+        0.06904674248889986,
+        0.06604318365119083,
+        0.06528026673270586,
+        0.061708112200964636,
+        0.0617081122009646,
+        0.05881283298318865,
+        0.05453565701449414,
+        0.05230656170167254,
+        0.05189435868550289,
+        0.04914987266048735,
+        0.04754386243234581,
+        0.041839330797112384,
+        0.03685162812454234,
+        0.03510755851653348
+      ]
+    },
+    {
+      "outer_fold": 4,
+      "outer_train_n": 4783,
+      "outer_test_n": 1195,
+      "inner_folds": 3,
+      "accepted_by_cross_validated_learnability_gate": false,
+      "relative_improvement": 0.015200856058232659,
+      "selected_terms": [
+        "(x18*x27)",
+        "(x2+x34)",
+        "(x5*x20)"
+      ],
+      "raw_mean_contrast_shift": -0.017947992808709408,
+      "screened_feature_indices": [
+        1,
+        4,
+        33,
+        17,
+        30,
+        18,
+        32,
+        3,
+        28,
+        25,
+        38,
+        24,
+        7,
+        6,
+        19,
+        40,
+        5,
+        23,
+        29,
+        27,
+        26,
+        31,
+        44,
+        34,
+        39
+      ],
+      "screened_feature_scores": [
+        0.07937850597182639,
+        0.07788210184785327,
+        0.07316565467514578,
+        0.07131134718964499,
+        0.06963390374409836,
+        0.06704238808211273,
+        0.06702421379905091,
+        0.06471646775780036,
+        0.057814619205078896,
+        0.05592269610500409,
+        0.051719833581056286,
+        0.05032243785931921,
+        0.04937619348317738,
+        0.04937619348317736,
+        0.04915665492396705,
+        0.047310764299050026,
+        0.04635420509327757,
+        0.045331429952443075,
+        0.043579139137682514,
+        0.04203618445515032,
+        0.04203564904491888,
+        0.04027473998965163,
+        0.0394556913458061,
+        0.039340559955018686,
+        0.03859563119907842
+      ]
+    }
+  ],
+  "metrics": {
+    "base": {
+      "mean_arr": 0.02251554309870635,
+      "arr_calibration_error": 0.00569650042596254,
+      "benefit_sd": 0.015806283462899227,
+      "factual_mse": 0.1872391488453939,
+      "recommendation_fraction": {
+        "0.01": 0.869187019069923,
+        "0.02": 0.5399799263967883,
+        "0.03": 0.3477751756440281
+      },
+      "interaction": {
+        "scale": "risk-difference interaction per one SD higher predicted ARR",
+        "estimate_on_adverse_outcome": -0.011894784162885988,
+        "robust_hc3_standard_error": 0.013001858654388151,
+        "ci95": [
+          -0.037378427125486766,
+          0.013588858799714786
+        ],
+        "p_value": 0.36026901800956546,
+        "direction_if_ranking_valid": "negative"
+      },
+      "fold_adjusted_rank_check": {
+        "estimand": "within-outer-fold benefit-rank interaction per one SD rank",
+        "estimate_on_adverse_outcome": -0.009253666066287483,
+        "robust_hc3_standard_error": 0.012566514479004818,
+        "ci95": [
+          -0.03388403444513692,
+          0.015376702312561958
+        ],
+        "p_value": 0.4615025646475097,
+        "tertiles": [
+          {
+            "tertile": 1,
+            "n": 1993,
+            "control_n": 1005,
+            "treated_n": 988,
+            "observed_arr": 0.017915483312184066
+          },
+          {
+            "tertile": 2,
+            "n": 1992,
+            "control_n": 1018,
+            "treated_n": 974,
+            "observed_arr": 0.007148533784083644
+          },
+          {
+            "tertile": 3,
+            "n": 1993,
+            "control_n": 975,
+            "treated_n": 1018,
+            "observed_arr": 0.0284348395546824
+          }
+        ]
+      }
+    },
+    "raw_correction_candidate": {
+      "mean_arr": 0.027983058415401198,
+      "arr_calibration_error": 0.011164015742657386,
+      "benefit_sd": 0.04958148190109971,
+      "factual_mse": 0.18617757109097618,
+      "recommendation_fraction": {
+        "0.01": 0.689695550351288,
+        "0.02": 0.5531950485112077,
+        "0.03": 0.4499832719973235
+      },
+      "interaction": {
+        "scale": "risk-difference interaction per one SD higher predicted ARR",
+        "estimate_on_adverse_outcome": -0.027450167442316924,
+        "robust_hc3_standard_error": 0.01210254524220146,
+        "ci95": [
+          -0.05117115611703178,
+          -0.003729178767602065
+        ],
+        "p_value": 0.023321176104607693,
+        "direction_if_ranking_valid": "negative"
+      },
+      "fold_adjusted_rank_check": {
+        "estimand": "within-outer-fold benefit-rank interaction per one SD rank",
+        "estimate_on_adverse_outcome": -0.021130976328097167,
+        "robust_hc3_standard_error": 0.01261032768333676,
+        "ci95": [
+          -0.04584721858743722,
+          0.003585265931242882
+        ],
+        "p_value": 0.09379929740765237,
+        "tertiles": [
+          {
+            "tertile": 1,
+            "n": 1993,
+            "control_n": 1017,
+            "treated_n": 976,
+            "observed_arr": 8.764930605931198e-05
+          },
+          {
+            "tertile": 2,
+            "n": 1992,
+            "control_n": 981,
+            "treated_n": 1011,
+            "observed_arr": 0.02051137790119084
+          },
+          {
+            "tertile": 3,
+            "n": 1993,
+            "control_n": 1000,
+            "treated_n": 993,
+            "observed_arr": 0.02890433031218531
+          }
+        ]
+      }
+    },
+    "centered_correction_candidate": {
+      "mean_arr": 0.021883801118302557,
+      "arr_calibration_error": 0.005064758445558745,
+      "benefit_sd": 0.048713063340168145,
+      "factual_mse": 0.18614152733447006,
+      "recommendation_fraction": {
+        "0.01": 0.6559049849447975,
+        "0.02": 0.47992639678822346,
+        "0.03": 0.3011040481766477
+      },
+      "interaction": {
+        "scale": "risk-difference interaction per one SD higher predicted ARR",
+        "estimate_on_adverse_outcome": -0.030487504425692508,
+        "robust_hc3_standard_error": 0.012095123112419502,
+        "ci95": [
+          -0.054193945726034726,
+          -0.006781063125350286
+        ],
+        "p_value": 0.011714016206811045,
+        "direction_if_ranking_valid": "negative"
+      },
+      "fold_adjusted_rank_check": {
+        "estimand": "within-outer-fold benefit-rank interaction per one SD rank",
+        "estimate_on_adverse_outcome": -0.02116332102307742,
+        "robust_hc3_standard_error": 0.012610296095989024,
+        "ci95": [
+          -0.04587950137121591,
+          0.003552859325061067
+        ],
+        "p_value": 0.09329688705548293,
+        "tertiles": [
+          {
+            "tertile": 1,
+            "n": 1993,
+            "control_n": 1018,
+            "treated_n": 975,
+            "observed_arr": -0.0001934411364666877
+          },
+          {
+            "tertile": 2,
+            "n": 1992,
+            "control_n": 980,
+            "treated_n": 1012,
+            "observed_arr": 0.02062595789303856
+          },
+          {
+            "tertile": 3,
+            "n": 1993,
+            "control_n": 1000,
+            "treated_n": 993,
+            "observed_arr": 0.02890433031218531
+          }
+        ]
+      }
+    },
+    "raw_correction_gated": {
+      "mean_arr": 0.022580071918957115,
+      "arr_calibration_error": 0.005761029246213304,
+      "benefit_sd": 0.027519701269345016,
+      "factual_mse": 0.1876247933588594,
+      "recommendation_fraction": {
+        "0.01": 0.8297089327534293,
+        "0.02": 0.4934760789561726,
+        "0.03": 0.2887253261960522
+      },
+      "interaction": {
+        "scale": "risk-difference interaction per one SD higher predicted ARR",
+        "estimate_on_adverse_outcome": -0.00927316319377073,
+        "robust_hc3_standard_error": 0.012683088844810848,
+        "ci95": [
+          -0.03413201732959999,
+          0.015585690942058531
+        ],
+        "p_value": 0.4646912549163129,
+        "direction_if_ranking_valid": "negative"
+      },
+      "fold_adjusted_rank_check": {
+        "estimand": "within-outer-fold benefit-rank interaction per one SD rank",
+        "estimate_on_adverse_outcome": -0.008080674248263059,
+        "robust_hc3_standard_error": 0.01236372189000862,
+        "ci95": [
+          -0.03231356915267995,
+          0.016152220656153835
+        ],
+        "p_value": 0.5133828032510802,
+        "tertiles": [
+          {
+            "tertile": 1,
+            "n": 1993,
+            "control_n": 1028,
+            "treated_n": 965,
+            "observed_arr": 0.025038809701417364
+          },
+          {
+            "tertile": 2,
+            "n": 1992,
+            "control_n": 1004,
+            "treated_n": 988,
+            "observed_arr": -0.009222220430020855
+          },
+          {
+            "tertile": 3,
+            "n": 1993,
+            "control_n": 966,
+            "treated_n": 1027,
+            "observed_arr": 0.03226950998002187
+          }
+        ]
+      }
+    },
+    "centered_correction_gated": {
+      "mean_arr": 0.021739307062292414,
+      "arr_calibration_error": 0.004920264389548602,
+      "benefit_sd": 0.027516286242201562,
+      "factual_mse": 0.1876161402029334,
+      "recommendation_fraction": {
+        "0.01": 0.8290398126463701,
+        "0.02": 0.48711943793911006,
+        "0.03": 0.28805620608899296
+      },
+      "interaction": {
+        "scale": "risk-difference interaction per one SD higher predicted ARR",
+        "estimate_on_adverse_outcome": -0.01032122698946449,
+        "robust_hc3_standard_error": 0.012604974947485657,
+        "ci95": [
+          -0.03502697788653638,
+          0.014384523907607397
+        ],
+        "p_value": 0.41288814946544417,
+        "direction_if_ranking_valid": "negative"
+      },
+      "fold_adjusted_rank_check": {
+        "estimand": "within-outer-fold benefit-rank interaction per one SD rank",
+        "estimate_on_adverse_outcome": -0.008133270783261634,
+        "robust_hc3_standard_error": 0.012363866559071377,
+        "ci95": [
+          -0.03236644923904153,
+          0.016099907672518263
+        ],
+        "p_value": 0.5106500545687066,
+        "tertiles": [
+          {
+            "tertile": 1,
+            "n": 1993,
+            "control_n": 1028,
+            "treated_n": 965,
+            "observed_arr": 0.026011572347331757
+          },
+          {
+            "tertile": 2,
+            "n": 1992,
+            "control_n": 1004,
+            "treated_n": 988,
+            "observed_arr": -0.010218236366275835
+          },
+          {
+            "tertile": 3,
+            "n": 1993,
+            "control_n": 966,
+            "treated_n": 1027,
+            "observed_arr": 0.03226950998002187
+          }
+        ]
+      }
+    }
+  },
+  "prediction_path": "results/sandercock-nested-oof-logic-s-v1/nested_oof_predictions.npz",
+  "prediction_sha256": "b69351c13b3fe78cfe5507eb64f30d9bedc4ff40a8ead2c0c7eb883d67129350"
+}

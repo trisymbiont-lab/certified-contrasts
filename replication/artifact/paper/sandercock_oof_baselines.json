@@ -1,0 +1,261 @@
+{
+  "schema": "sandercock-oof-baselines-v1",
+  "cohort": "postpilot_ct_aspirin_only",
+  "n": 5978,
+  "outer_folds": 5,
+  "randomized_full_cohort_arr": 0.01681904267274381,
+  "models": {
+    "treatment_structured_sr": "six-term pooled-development restricted SR",
+    "s_random_forest": "S-learner RF with [x,t,t*x] design"
+  },
+  "records": {
+    "treatment_structured_sr": [
+      {
+        "fold": 0,
+        "train_n": 4782,
+        "test_n": 1196,
+        "accepted": true,
+        "selected_terms": [
+          "(x30-x2)",
+          "(x5+x24)",
+          "exp(2*x30*x2)",
+          "(x18+x13)",
+          "(x33*x11)",
+          "(x21*x31)"
+        ],
+        "cv_relative_gain": 0.2635640772213262,
+        "runtime_seconds": 11.411981400000514,
+        "prediction_path": "results/sandercock-oof-baselines-v1/sr/fold_0.npz",
+        "prediction_sha256": "e0a9b900835f3285c0b2c557935d8e21f1ee7b7b524f41a7fe5b2b3499f40503"
+      },
+      {
+        "fold": 1,
+        "train_n": 4782,
+        "test_n": 1196,
+        "accepted": true,
+        "selected_terms": [
+          "(x30-x2)",
+          "(x5+x24)",
+          "exp(2*x30*x2)",
+          "(x33*x11)",
+          "(x18+x13)",
+          "(x41+x21)"
+        ],
+        "cv_relative_gain": 0.26027111304484585,
+        "runtime_seconds": 11.316218500011018,
+        "prediction_path": "results/sandercock-oof-baselines-v1/sr/fold_1.npz",
+        "prediction_sha256": "1c238e7cef1a291dfee71ffedb296dfe498ed9391a3a4b0b0b22914fef3707dd"
+      },
+      {
+        "fold": 2,
+        "train_n": 4782,
+        "test_n": 1196,
+        "accepted": true,
+        "selected_terms": [
+          "(x5-x2)",
+          "(x30+x24)",
+          "exp(2*x5*x2)",
+          "(x18+x13)",
+          "(x33*x11)",
+          "(x25-x8)"
+        ],
+        "cv_relative_gain": 0.25822756738052066,
+        "runtime_seconds": 11.318832300006761,
+        "prediction_path": "results/sandercock-oof-baselines-v1/sr/fold_2.npz",
+        "prediction_sha256": "f0919aaee0665aa54b8f8c61a7aacb185a125e9847687956265b4d5b283a9afb"
+      },
+      {
+        "fold": 3,
+        "train_n": 4783,
+        "test_n": 1195,
+        "accepted": true,
+        "selected_terms": [
+          "(x5-x2)",
+          "(x30+x24)",
+          "exp(2*x5*x2)",
+          "(x18+x13)",
+          "(x33*x11)",
+          "exp(2*x30*x2)"
+        ],
+        "cv_relative_gain": 0.262375730839581,
+        "runtime_seconds": 11.36296990000119,
+        "prediction_path": "results/sandercock-oof-baselines-v1/sr/fold_3.npz",
+        "prediction_sha256": "26f5fb9ad6e1cbbaa7abbeebfb25deab6a310883ae2e8b55d62a6fc3873aaa47"
+      },
+      {
+        "fold": 4,
+        "train_n": 4783,
+        "test_n": 1195,
+        "accepted": true,
+        "selected_terms": [
+          "(x30-x2)",
+          "(x5+x24)",
+          "exp(2*x30*x2)",
+          "(x33+x18)",
+          "(x7+x14)",
+          "(x33*x12)"
+        ],
+        "cv_relative_gain": 0.25885463411416537,
+        "runtime_seconds": 11.822233099999721,
+        "prediction_path": "results/sandercock-oof-baselines-v1/sr/fold_4.npz",
+        "prediction_sha256": "1322b3d90d5b3d58878efc6f066a04d8ff24e895801e9e0feb538522d725c403"
+      }
+    ],
+    "s_random_forest": [
+      {
+        "fold": 0,
+        "train_n": 4782,
+        "test_n": 1196,
+        "runtime_seconds": 0.37379040000087116,
+        "prediction_path": "results/sandercock-oof-baselines-v1/rf/fold_0.npz",
+        "prediction_sha256": "529f804b63d2e15faa294e70d2e9059f95398282c5fd32f06c62e82df15329d3"
+      },
+      {
+        "fold": 1,
+        "train_n": 4782,
+        "test_n": 1196,
+        "runtime_seconds": 0.37205989999347366,
+        "prediction_path": "results/sandercock-oof-baselines-v1/rf/fold_1.npz",
+        "prediction_sha256": "7f067c40aa4720e3ea1d4d72b400955e9adf6ca7a73e191f56bf1d385efbc768"
+      },
+      {
+        "fold": 2,
+        "train_n": 4782,
+        "test_n": 1196,
+        "runtime_seconds": 0.3679670000128681,
+        "prediction_path": "results/sandercock-oof-baselines-v1/rf/fold_2.npz",
+        "prediction_sha256": "abb463ebc685788967f526c93d232f31db3ff9327f5bba86c8c319276659fb7c"
+      },
+      {
+        "fold": 3,
+        "train_n": 4783,
+        "test_n": 1195,
+        "runtime_seconds": 0.3754107999993721,
+        "prediction_path": "results/sandercock-oof-baselines-v1/rf/fold_3.npz",
+        "prediction_sha256": "c0ca681ccabcd2b2b89b6a9702d9f8e50d937781eb72a1cfa610e4680acbae27"
+      },
+      {
+        "fold": 4,
+        "train_n": 4783,
+        "test_n": 1195,
+        "runtime_seconds": 0.3685350000014296,
+        "prediction_path": "results/sandercock-oof-baselines-v1/rf/fold_4.npz",
+        "prediction_sha256": "a79eff89d513baede9aa1f38d291da9853d7cc72f3305d3cd1b944f3dc4a2926"
+      }
+    ]
+  },
+  "metrics": {
+    "treatment_structured_sr": {
+      "mean_arr": 0.02647423710591307,
+      "arr_calibration_error": 0.00965519443316926,
+      "benefit_sd": 0.04138852117290322,
+      "factual_mse": 0.1787035415603688,
+      "recommendation_fraction": {
+        "0.01": 0.639344262295082,
+        "0.02": 0.5055202408832385,
+        "0.03": 0.4098360655737705
+      },
+      "interaction": {
+        "scale": "risk-difference interaction per one SD higher predicted ARR",
+        "estimate_on_adverse_outcome": -0.003088539257601686,
+        "robust_hc3_standard_error": 0.012848651903495297,
+        "ci95": [
+          -0.02827189698845247,
+          0.022094818473249095
+        ],
+        "p_value": 0.810036869136449,
+        "direction_if_ranking_valid": "negative"
+      },
+      "fold_adjusted_rank_check": {
+        "estimand": "within-outer-fold benefit-rank interaction per one SD rank",
+        "estimate_on_adverse_outcome": 0.0010376647957346895,
+        "robust_hc3_standard_error": 0.0125237278691205,
+        "ci95": [
+          -0.02350884182774149,
+          0.02558417141921087
+        ],
+        "p_value": 0.933966116826688,
+        "tertiles": [
+          {
+            "tertile": 1,
+            "n": 1993,
+            "control_n": 979,
+            "treated_n": 1014,
+            "observed_arr": 0.03249804070893092
+          },
+          {
+            "tertile": 2,
+            "n": 1992,
+            "control_n": 1027,
+            "treated_n": 965,
+            "observed_arr": -0.0002926174632084111
+          },
+          {
+            "tertile": 3,
+            "n": 1993,
+            "control_n": 992,
+            "treated_n": 1001,
+            "observed_arr": 0.020887378750282015
+          }
+        ]
+      }
+    },
+    "s_random_forest": {
+      "mean_arr": 0.029339077184050828,
+      "arr_calibration_error": 0.012520034511307017,
+      "benefit_sd": 0.07276014769016229,
+      "factual_mse": 0.1808336599114692,
+      "recommendation_fraction": {
+        "0.01": 0.5710940113750418,
+        "0.02": 0.5080294412847106,
+        "0.03": 0.4483104717296755
+      },
+      "interaction": {
+        "scale": "risk-difference interaction per one SD higher predicted ARR",
+        "estimate_on_adverse_outcome": -0.021516352237051346,
+        "robust_hc3_standard_error": 0.012990476489015763,
+        "ci95": [
+          -0.04697768615552224,
+          0.0039449816814195494
+        ],
+        "p_value": 0.09765755870323285,
+        "direction_if_ranking_valid": "negative"
+      },
+      "fold_adjusted_rank_check": {
+        "estimand": "within-outer-fold benefit-rank interaction per one SD rank",
+        "estimate_on_adverse_outcome": -0.023487348962461865,
+        "robust_hc3_standard_error": 0.01294565450126022,
+        "ci95": [
+          -0.0488608317849319,
+          0.001886133860008167
+        ],
+        "p_value": 0.06963098103766982,
+        "tertiles": [
+          {
+            "tertile": 1,
+            "n": 1993,
+            "control_n": 1013,
+            "treated_n": 980,
+            "observed_arr": -0.014576827769607337
+          },
+          {
+            "tertile": 2,
+            "n": 1992,
+            "control_n": 1014,
+            "treated_n": 978,
+            "observed_arr": 0.0227126970874022
+          },
+          {
+            "tertile": 3,
+            "n": 1993,
+            "control_n": 971,
+            "treated_n": 1022,
+            "observed_arr": 0.03805063071741965
+          }
+        ]
+      }
+    }
+  },
+  "prediction_path": "results/sandercock-oof-baselines-v1/oof_predictions.npz",
+  "prediction_sha256": "e33a09b174e0d965b4b4a60c80da0687e9bda119fdc87a56d2414ddbc68e126b"
+}

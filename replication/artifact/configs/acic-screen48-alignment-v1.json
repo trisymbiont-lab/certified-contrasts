@@ -1,0 +1,77 @@
+{
+  "schema_version": "cpi-benchmark-suite-v1",
+  "suite_id": "acic-screen48-alignment-v1",
+  "data": {
+    "simulation_root": "../../nrn_testing/data"
+  },
+  "datasets": [
+    {
+      "name": "acic_2018",
+      "variants": [
+        "71238760fc594400978c7483ae5f5184",
+        "77c2dc7251d64d15b907ce36a9854d5c"
+      ],
+      "protocol": "native_five_way",
+      "selection_note": "Repair the only two ACIC cases whose retained small-model symbolic screen was 24 rather than the panel setting of 48."
+    }
+  ],
+  "models": [
+    "cpi.factual.system.additive",
+    "cpi.factual.system.treatment_gated"
+  ],
+  "seeds": [
+    42
+  ],
+  "progress_interval_seconds": 20,
+  "torch_device": "cuda",
+  "acceptance_threshold_sweep": {
+    "enabled": false
+  },
+  "nuisance": {
+    "kind": "ridge",
+    "folds": 5,
+    "clip": 0.025,
+    "use_known_propensity": true
+  },
+  "probe_tune": {
+    "enabled": false
+  },
+  "model_config": {
+    "cpi.factual.system.additive": {
+      "acceptance_complexity_penalty": 1e-05,
+      "clauses": 8,
+      "device": "cuda",
+      "epochs": 100,
+      "learning_rate": 0.003,
+      "max_symbolic_terms": 4,
+      "minimum_acceptance_improvement": 0.02,
+      "minimum_discovery_improvement": 0.05,
+      "minimum_marginal_term_improvement": 0.005,
+      "minimum_treatment_contrast_rms": 1e-06,
+      "predicates_per_clause": 2,
+      "require_treatment_pathway": true,
+      "restarts": 2,
+      "symbolic_complexity_penalty": 1e-05,
+      "symbolic_folds": 5,
+      "symbolic_max_features": 48
+    },
+    "cpi.factual.system.treatment_gated": {
+      "acceptance_complexity_penalty": 1e-05,
+      "clauses": 8,
+      "device": "cuda",
+      "epochs": 100,
+      "learning_rate": 0.003,
+      "max_symbolic_terms": 4,
+      "minimum_acceptance_improvement": 0.02,
+      "minimum_discovery_improvement": 0.05,
+      "minimum_marginal_term_improvement": 0.005,
+      "minimum_treatment_contrast_rms": 1e-06,
+      "predicates_per_clause": 2,
+      "require_treatment_pathway": true,
+      "restarts": 2,
+      "symbolic_complexity_penalty": 1e-05,
+      "symbolic_folds": 5,
+      "symbolic_max_features": 48
+    }
+  }
+}

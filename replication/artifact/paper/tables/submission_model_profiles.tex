@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Fixed Logic model profiles. Symbolic cross-validation uses five folds, clamped to available arm counts. All benchmark CF3 models and the matched certification audit use the large profile.}
+\label{tab:model-profiles}
+\small
+\begin{tabular}{lcc}
+\toprule
+Setting & Single-fit & CF3 \\
+\midrule
+Clauses / literals per clause & 8 / 2 & 16 / 4 \\
+Maximum epochs / restarts & 100 / 2 & 150 / 3 \\
+Maximum symbolic terms & 4 & 6 \\
+IHDP / ACIC screened features & 24 / 48 & 25 / 25 \\
+Discovery improvement & 0.05 & 0.02 \\
+Marginal term improvement & 0.005 & 0.002 \\
+Acceptance improvement & 0.02 & 0.01 \\
+\bottomrule
+\end{tabular}
+\end{table}

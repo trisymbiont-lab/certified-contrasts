@@ -1,0 +1,139 @@
+{
+  "schema": "logic-cate-extraction-v1",
+  "files": [
+    {
+      "source": "src/causal_predicate_invention/formula.py",
+      "source_sha256": "afd1fe2b65444ed5e6f389ac8a9bbe903aec0b64a6f1c67469ec657f38fa9c77",
+      "destination": "src/logic_cate/_core/formula.py",
+      "mode": "whole module",
+      "definitions": null,
+      "methods": null,
+      "extracted_sha256": "f9d6ae3711068ba94c098227aa28c44678d19fb9fc7cb5d3e2597454d44b0adb"
+    },
+    {
+      "source": "src/causal_predicate_invention/gates.py",
+      "source_sha256": "a678e4bdf3715359de0e2803e0bc27036468f94eae8e827ef87f47464e23612c",
+      "destination": "src/logic_cate/_core/gates.py",
+      "mode": "whole module",
+      "definitions": null,
+      "methods": null,
+      "extracted_sha256": "3ba1b20a292249c938518f57ada8f2956b9f84fd785caa1517f0ba616d7d01a2"
+    },
+    {
+      "source": "src/causal_predicate_invention/units.py",
+      "source_sha256": "b0a644cad7c32e69d0eff01adedb17964adef4ccb678464a01cc8b9c4c917214",
+      "destination": "src/logic_cate/_core/units.py",
+      "mode": "whole module",
+      "definitions": null,
+      "methods": null,
+      "extracted_sha256": "5386d7ed5a1e5ef4d61d4d88e2def90856004efea12fa9bef0a61292eb7b15b6"
+    },
+    {
+      "source": "src/causal_predicate_invention/dnf_sem.py",
+      "source_sha256": "905f057f87d4fac22c9b9882255c36db29bd903567463f781ec33f6cd07f126b",
+      "destination": "src/logic_cate/_core/dnf_sem.py",
+      "mode": "whole module",
+      "definitions": null,
+      "methods": null,
+      "extracted_sha256": "660d889e37f8f96d65b1a407ca9a69db5c90c8f3af52215d861b393421f8754f"
+    },
+    {
+      "source": "src/causal_predicate_invention/contrast_interpretation.py",
+      "source_sha256": "888340e4cef89fead6a220e9c982e7f723483e6a567ea7ad9297762fa2afd1a7",
+      "destination": "src/logic_cate/_core/contrast_interpretation.py",
+      "mode": "whole module",
+      "definitions": null,
+      "methods": null,
+      "extracted_sha256": "dbdb548c77aea5e2b9bf6a1037d7613c18924f5adfdcfa27ffef4903422b5ebc"
+    },
+    {
+      "source": "src/causal_predicate_invention/network.py",
+      "source_sha256": "fa835905ea822d50c997b031775eea4996db5e0e75fc910e6a2c5d9a40d53bfe",
+      "destination": "src/logic_cate/_core/network.py",
+      "mode": "selected definitions",
+      "definitions": [
+        "LearnableMaskDNFBlock"
+      ],
+      "methods": null,
+      "extracted_sha256": "e8676b53782746299fd1a24ce2c0d6c6a4e16ebeaccca276d1fccdfd526580c0"
+    },
+    {
+      "source": "src/causal_predicate_invention/causal.py",
+      "source_sha256": "8b7ddc9ce464774e8ce3c14965cf8b7e1f2f169dfbca0542a9ce3cb7565dc149",
+      "destination": "src/logic_cate/_core/causal.py",
+      "mode": "selected definitions",
+      "definitions": [
+        "RMVPotentialOutcomes",
+        "ConstrainedRMVEffectLearner",
+        "ConstrainedRMVSLearner"
+      ],
+      "methods": {
+        "ConstrainedRMVSLearner": [
+          "__init__",
+          "_configuration_targets",
+          "_design",
+          "fit",
+          "predict_outcome",
+          "predict_potential_outcomes",
+          "predict_tau",
+          "compiled_formula"
+        ]
+      },
+      "extracted_sha256": "979fa9769ac7b326faf91695b351a7df11ab769d12f543f706d212427891e0bb"
+    },
+    {
+      "source": "src/causal_predicate_invention/predicate_invention.py",
+      "source_sha256": "a2ee85d830900f2f2d5286a2debd3988a1b86748aba0354082d0f553c06da2b5",
+      "destination": "src/logic_cate/_core/predicate_invention.py",
+      "mode": "selected definitions",
+      "definitions": [
+        "SymbolicExpression",
+        "FactualSymbolicCorrection",
+        "FactualSymbolicCorrectionSet",
+        "CandidateScore",
+        "InventionSearchResult",
+        "restricted_expression_library",
+        "_fit_factual_baseline",
+        "_fit_factual_correction_set",
+        "_fit_factual_control_only",
+        "_factual_candidate_fold_loss",
+        "_projected_factual_candidate_scores",
+        "select_factual_symbolic_corrections"
+      ],
+      "methods": null,
+      "extracted_sha256": "2e94b92197ec6e40ee77350845c0f5587a350ba48ea308ae1ebc7324b4139ee8"
+    },
+    {
+      "source": "src/causal_predicate_invention/benchmarks/cpi_models.py",
+      "source_sha256": "aa639905a91858f42f33ff5bb71c049b8e48d680247d2e82d563bdfeba43966a",
+      "destination": "src/logic_cate/_core/screening.py",
+      "mode": "selected definitions",
+      "definitions": [
+        "_screen_factual_symbolic_features"
+      ],
+      "methods": null,
+      "extracted_sha256": "7a67be8597ba7a8d4ac8d35241c6e5bc086e23cc1722db46bad71aec05ea8273"
+    },
+    {
+      "source": "paper/reproducibility/rational_contrast.py",
+      "source_sha256": "045376199b7d6aca97d02430dc95f9f0f61e0fc5fdca515fd34822cb45b986bb",
+      "destination": "src/logic_cate/_core/rational.py",
+      "mode": "whole module",
+      "definitions": null,
+      "methods": null,
+      "extracted_sha256": "c15afe98f6eaa54647536684895f9fd45bc8756869a3ed1d6b3f6d78e235dc01"
+    }
+  ],
+  "notes": [
+    "Numerical bodies preserved. Legacy Robinson-only search types removed from the factual search result annotation.",
+    "Public estimators, validation, preprocessing and portable certificate interface are new adapters.",
+    "No datasets, benchmark runners, result archives or paper assets are included."
+  ],
+  "source_equivalence_checked": true,
+  "reproduction_extension": {
+    "date": "2026-09-25",
+    "description": "Historical extraction hashes remain provenance of the original extraction; current files include public ridge correction, library selection, correction-only and deterministic artifact APIs.",
+    "ridge_source": "research_notes/ridge_stability_solver.py",
+    "validation": "95 package tests; 18 correction replays match archived predictions bitwise; worked certificate retains exactly the archived rational graphs."
+  }
+}
